@@ -19,9 +19,6 @@ class: devsum-slide
 <p style="text-align:center;margin:16px 0 0;font-size:20px;font-weight:700;color:var(--dark-navy)">
   Follow along: <span style="color:var(--brand)">github.com/debs-obrien/debbie.codes</span>
 </p>
-<p style="text-align:center;margin:8px 0 0;font-size:17px;font-weight:700;color:var(--orange)">
-  Still to add: an alert when a scheduled job never starts.
-</p>
 
 </div>
 
@@ -60,6 +57,5 @@ PRESENTER NOTES, THE SIX STEPS
 - Rough timing: 16:35 to 17:20.
 - Walk the checklist once. This replaces the old build and safety checklist slides.
 - Link: https://github.com/debs-obrien/debbie.codes (public workflows under .github/workflows).
-- Still to add: missed-start alert. Failure alerts already exist.
 - Safety folded in: main's code merges, secrets only from main, person for risk, exact commit, new content only.
 -->

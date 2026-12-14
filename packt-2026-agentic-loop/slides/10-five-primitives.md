@@ -15,7 +15,7 @@ class: devsum-slide
   </div>
   <div class="prim-card" style="border-color:var(--orange)">
     <div class="prim-name">Timers</div>
-    <p>Cron runs on a schedule. Heartbeat still to add.</p>
+    <p>Cron runs on a schedule.</p>
   </div>
   <div class="prim-card" style="border-color:var(--purple)">
     <div class="prim-name">Memory</div>
@@ -32,7 +32,7 @@ class: devsum-slide
 </div>
 
 <p style="font-size:18px;color:var(--text-dim);margin:16px auto 0;max-width:1040px;line-height:1.4">
-  Cron = a timer that runs on a schedule. Heartbeat = a regular "I'm still running" signal (still to add). Token = a password for a script.
+  Cron = a timer that runs on a schedule. Token = a password for a script.
 </p>
 
 </div>
@@ -80,6 +80,6 @@ PRESENTER NOTES, FIVE BUILDING BLOCKS
 - Rough timing: 11:15 to 13:00.
 - Source: https://claude.com/resources/articles/building-always-on-agents
 - Walk each block once.
-- Cron = a timer that runs on a schedule. Heartbeat = a regular "I'm still running" signal (still to add). Token = a password for a script.
+- Cron = a timer that runs on a schedule. Token = a password for a script.
 - Do not claim the whole loop is PAT-free. Copilot steps still use a PAT.
 -->

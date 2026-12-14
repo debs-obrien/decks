@@ -12,7 +12,6 @@ class: devsum-slide
   <img src="../public/proof/step4-ci-alert-issue-755.png" alt="GitHub ci-alert issue opened by scheduled-failure-alert after an Endform failure" />
 </div>
 
-<p style="text-align:center;font-size:17px;font-weight:700;color:#b45309;margin:8px 0 0">Still to add: an alert when a scheduled job never starts.</p>
 
 </div>
 
@@ -42,5 +41,4 @@ PRESENTER NOTES, STEP 4
 - Do not say the scheduled bug hunt is green. Those failed on bad credentials until today. Only today's manual hunt runs passed.
 - The last Endform failure was a PDF worker setup problem on Endform's machines, fixed in #752. A run on a PR then passed 243 tests. Next scheduled run 21 Dec.
 - This alert came from a manual Endform run. The same alert covers scheduled runs.
-- Still to add: an alert when a scheduled job never starts.
 -->

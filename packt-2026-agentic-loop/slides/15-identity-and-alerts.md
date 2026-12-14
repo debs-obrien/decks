@@ -17,9 +17,6 @@ class: devsum-slide
   <div class="task-card" style="padding:12px 16px">
     <h3 style="margin:0;font-size:20px">Since today, if a run fails, it opens an alert.</h3>
   </div>
-  <div class="task-card" style="padding:12px 16px">
-    <h3 style="margin:0;font-size:20px">Still to add: an alert when a run never starts.</h3>
-  </div>
 </div>
 
 </div>
@@ -29,6 +26,6 @@ PRESENTER NOTES, BOT ACCOUNT
 - Rough timing: 23:40 to 24:30.
 - A token is a password for a script. My personal one can do everything I can. That is how silent weeks of failure happened.
 - A GitHub App is a bot account with a short-lived key and one repo.
-- Since today, if a run fails, it opens an alert. Heartbeat for missing runs is still to add.
+- Since today, if a run fails, it opens an alert.
 - Do not claim the whole loop is PAT-free. Copilot steps still use a PAT.
 -->
