@@ -7,7 +7,7 @@ class: devsum-slide
 
 <span class="title-badge">Step 5</span>
 <h2 style="margin-top:10px">Repeat</h2>
-<p class="lede" style="margin-bottom:28px">Same trigger. Same check. Next time, quieter failures.</p>
+<p class="lede" style="margin-bottom:28px">Same trigger. Same check. Next time, fewer silent failures.</p>
 
 <div class="diagram-chain" style="max-width:1000px">
   <div class="diagram-node blue"><div class="label">Trigger</div></div>

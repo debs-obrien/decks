@@ -14,7 +14,7 @@ class: devsum-slide
   <div class="check-item"><span>☐</span> No PR code with secrets</div>
   <div class="check-item"><span>☐</span> Merge pinned to commit</div>
   <div class="check-item"><span>☐</span> Required check + ruleset</div>
-  <div class="check-item"><span>☐</span> Secrets limited to main</div>
+  <div class="check-item"><span>☐</span> Secrets in a main-only environment</div>
   <div class="check-item"><span>☐</span> Allowlist added files only</div>
   <div class="check-item"><span>☐</span> Heartbeat for missing runs</div>
 </div>

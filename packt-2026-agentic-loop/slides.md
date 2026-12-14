@@ -2,7 +2,7 @@
 layout: default
 theme: eloc
 title: "Build Your Own Agentic Loop"
-colorSchema: dark
+colorSchema: light
 highlighter: shiki
 css: unocss
 routerMode: hash
@@ -11,12 +11,18 @@ mdc: true
 drawings:
   persist: false
 mermaid:
-  theme: dark
+  theme: default
   flowchart:
     nodeSpacing: 60
     rankSpacing: 80
   themeVariables:
     fontSize: 24px
+    primaryColor: "#ffffff"
+    primaryTextColor: "#243746"
+    primaryBorderColor: "#d8002d"
+    lineColor: "#4a6a82"
+    secondaryColor: "#f3f5f4"
+    tertiaryColor: "#dfe8ef"
 info: |
   ## Build Your Own Agentic Loop
   Packt keynote. How an agentic loop works, what always-on agents need,

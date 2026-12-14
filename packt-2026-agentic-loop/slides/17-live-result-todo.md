@@ -55,7 +55,7 @@ PRESENTER NOTES, LIVE RESULT / NEXT
 - Rough timing: 21:00 to 22:00.
 - Stage body: Reviewed by two agents so far. Final review still running. A new video will be the first change through it.
 - Do not say tests green, review done, shipped, or published. Nothing has gone through the loop yet.
-- This morning: second agent found two more blockers, fixed, final re-review still running.
+- Every review round found new blockers. The fixes are in, and the final re-review is still running.
 - Prep links only (not on stage): https://github.com/debs-obrien/debbie.codes/pull/754 and https://github.com/debs-obrien/debbie.codes/pull/751
 - If I have a real result by then, drop it in here instead.
 -->

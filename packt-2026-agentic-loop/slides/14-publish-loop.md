@@ -9,20 +9,18 @@ class: devsum-slide
 <p class="lede" style="margin-bottom:10px;font-size:20px">Built today. Not merged yet. Final review still running.</p>
 
 <div class="pub-wrap">
+  <p class="trust-top">Untrusted: no secrets</p>
   <div class="pub-row">
-    <div class="pub-step" style="border-color:var(--blue)"><span>1</span><b>Eligibility</b></div>
+    <div class="pub-step" style="border-color:var(--blue)"><span>1</span><b>Eligibility</b><small>New files only</small></div>
     <div class="pub-arrow">→</div>
     <div class="pub-step" style="border-color:var(--purple)"><span>2</span><b>Preview QA</b></div>
   </div>
 
   <div class="trust-band">
     <div class="trust-dash"></div>
-    <div class="trust-labels">
-      <span class="trust-left">Untrusted: no secrets</span>
-      <span class="trust-right">Trusted: main's code</span>
-    </div>
   </div>
 
+  <p class="trust-bottom">Trusted: main's code</p>
   <div class="pub-row">
     <div class="pub-step" style="border-color:var(--accent)"><span>3</span><b>Bot merge</b><small>Pinned to that commit</small></div>
     <div class="pub-arrow">→</div>
@@ -73,7 +71,7 @@ class: devsum-slide
   color: var(--text);
 }
 .pub-step small {
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.3;
   color: var(--text-dim);
 }
@@ -85,27 +83,22 @@ class: devsum-slide
   font-weight: 900;
 }
 .trust-band {
-  margin: 10px 0;
-  padding: 4px 0;
+  margin: 8px 0 6px;
+  padding: 0;
 }
 .trust-dash {
-  border-top: 2px dashed rgba(245, 158, 11, 0.75);
-  margin-bottom: 6px;
+  border-top: 2px dashed rgba(180, 83, 9, 0.75);
 }
-.trust-labels {
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-}
-.trust-left,
-.trust-right {
-  flex: 1;
+.trust-top,
+.trust-bottom {
+  margin: 0 0 6px;
   font-size: 16px;
   font-weight: 700;
   line-height: 1.25;
+  text-align: center;
 }
-.trust-left { color: var(--orange); text-align: left; }
-.trust-right { color: var(--accent); text-align: right; }
+.trust-top { color: var(--orange); }
+.trust-bottom { color: var(--accent); margin: 0 0 8px; }
 </style>
 
 <!--
@@ -113,7 +106,9 @@ PRESENTER NOTES, PUBLISH LOOP
 - Rough timing: 16:00 to 18:00.
 - Title meaning: the design for a publish loop on debbie.codes. Built today. Not merged yet. Final review still running. Nothing has published through it.
 - It is designed to run the lane below (say "is designed to", not "does"). Never claim it has shipped or gone live.
-- Trust boundary: Untrusted = PR check, no secrets. Trusted = main's code, App key in a protected environment. Short labels on stage; full wording here.
+- Trust boundary reads top/bottom: Untrusted above the dashed line over Eligibility and Preview QA. Trusted below it over Bot merge and Live check.
+- Untrusted = PR check, no secrets. Trusted = main's code, App key in a protected environment.
+- Box 1: New files only (video or podcast from me).
 - Box 3: Only if QA passed for this exact commit. Merge pinned to that SHA.
 - Box 4: Designed to wait for production to serve the merge (or later). Step name is "Live check"; that is the plan, not a result.
 - Fail: After 2 real smoke failures: revert PR plus alert issue, then it waits for my yes. A deploy timeout only alerts.

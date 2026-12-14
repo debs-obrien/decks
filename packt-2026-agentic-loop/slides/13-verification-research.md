@@ -43,7 +43,7 @@ PRESENTER NOTES, RESEARCH
 - Rough timing: 14:15 to 16:00.
 - Read one or two out loud. Do not dump every name.
 - Sources (prep only):
-  - Lauren Tan: poteto.fyi teardown of "The Complete Guide to pstack Pt. 1". Quote kept as in the research notes.
+  - Lauren Tan: https://poteto.fyi/en/articles/the-complete-guide-to-pstack-pt-1/ (quoted second-hand in a teardown of her work). Quote kept as in the research notes.
   - Addy Osmani: https://addyo.substack.com/p/agentic-verification . Full line: "I would always prefer a much better feedback loop to a slightly better model."
   - Matt Pocock: https://www.aihero.dev/essential-ai-coding-feedback-loops-for-type-script-projects . Shortened quote of "you need feedback loops so the AI can verify its own work".
   - Kent C. Dodds: https://kentcdodds.com/talks/closing-the-agentic-loop-getting-agents-to-safely-build-verify-and-ship . Full: "Agents can write code. That's not the hard part anymore. The hard part is trusting what they ship."

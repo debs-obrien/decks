@@ -31,7 +31,7 @@ class: devsum-slide
 PRESENTER NOTES, SECOND AGENT
 - Rough timing: 19:00 to 21:00.
 - Reviewers found blockers. Do not say review is finished.
-- This morning a second agent found two more blockers. Those were fixed. Final re-review is still running.
+- Every review round found new blockers. The fixes are in, and the final re-review is still running.
 - Gate running PR code is the big one. Fix: untrusted check with no secrets, trusted merge from main, pinned to the commit SHA.
 - Third card full wording: A faked "QA passed" status, a file-list bug that hid every file, a smoke check that could revert healthy content.
 - Who checks the checker?
