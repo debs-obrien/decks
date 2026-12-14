@@ -6,62 +6,37 @@ class: devsum-slide
 <div class="slide-inner">
 
 <span class="title-badge">Build your own · 3</span>
-<h2 style="margin-top:6px;font-size:34px">Make it safe overnight</h2>
-<p class="lede" style="margin-bottom:10px;font-size:20px">Identity, alerts, and a second pair of eyes.</p>
+<h2 style="margin-top:10px">Make it safe overnight</h2>
+<p class="lede">Three trust habits. The full list is next.</p>
 
-<div class="safe-list">
-  <div><span>5</span> Least-privilege bot identity</div>
-  <div><span>6</span> Alert on failure. Heartbeat for missing runs.</div>
-  <div><span>7</span> Human gate. Allowlist added files only.</div>
-  <div><span>8</span> Never run PR code where secrets live.</div>
-  <div><span>9</span> Merge pinned to the tested commit.</div>
-  <div><span>10</span> Required check. Secrets on main only.</div>
-  <div><span>11</span> Second agent reviews the first</div>
+<div class="card-row" style="margin-top:22px;gap:16px">
+  <div class="task-card" style="border-left:4px solid var(--blue)">
+    <span class="task-id" style="color:var(--blue)">5–6</span>
+    <h3>Bot identity and alerts</h3>
+  </div>
+  <div class="task-card" style="border-left:4px solid var(--orange)">
+    <span class="task-id" style="color:var(--orange)">7–10</span>
+    <h3>Human gate. Secrets stay on main.</h3>
+  </div>
+  <div class="task-card" style="border-left:4px solid var(--accent)">
+    <span class="task-id" style="color:var(--accent)">11</span>
+    <h3>Second agent reviews the first</h3>
+  </div>
 </div>
 
 </div>
-
-<style>
-.safe-list {
-  max-width: 980px;
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-.safe-list > div {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  background: var(--surface);
-  border: 1px solid var(--code-border);
-  border-radius: 12px;
-  padding: 10px 14px;
-  font-size: 20px;
-  font-weight: 700;
-  color: var(--text);
-  line-height: 1.25;
-}
-.safe-list span {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, var(--accent), var(--accent2));
-  color: #000;
-  font-weight: 800;
-  font-size: 14px;
-  flex-shrink: 0;
-}
-</style>
 
 <!--
 PRESENTER NOTES, BUILD 3
 - Rough timing: 24:30 to 26:00.
-- Full checklist items also live on the next two slides.
-- Never run PR code where secrets live. Merge pinned to the tested commit SHA.
+- Keep this short on stage. Full checklist is the next two slides.
+- 5 Least-privilege bot identity
+- 6 Alert on failure. Heartbeat for missing runs.
+- 7 Human gate. Allowlist added files only.
+- 8 Never run PR code where secrets live.
+- 9 Merge pinned to the tested commit SHA.
+- 10 Required check. Secrets on main only.
+- 11 Second agent reviews the first
 - Branch ruleset + required check. Secrets in an environment limited to main.
 - Second agent is not optional once the first agent can change the checks.
 -->
