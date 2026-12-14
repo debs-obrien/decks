@@ -22,7 +22,7 @@ class: devsum-slide
 </div>
 
 <p class="footer-note" style="font-size:26px;margin-top:28px;color:var(--text);font-weight:700">
-  Bots are "it". I stay the human at the risk gate.
+  I stay the human at the risk gate.
 </p>
 
 </div>
