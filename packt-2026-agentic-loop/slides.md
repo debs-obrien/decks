@@ -36,7 +36,6 @@ aspectRatio: "16/9"
 <div class="slide-inner center title-glow">
 
 <div style="display:flex;flex-direction:column;align-items:center;gap:8px">
-  <div class="title-badge">Packt Keynote · Airmeet · 14 Dec 2026</div>
   <h1 class="gradient-text" style="font-size:64px;margin:18px 0 14px;letter-spacing:-1.5px">Build Your Own<br>Agentic Loop</h1>
   <p style="font-size:28px;color:var(--text-dim);margin:0 auto;max-width:820px">Trigger, act, check, decide, repeat</p>
 </div>
