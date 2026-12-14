@@ -15,7 +15,7 @@ class: devsum-slide
     <h3 style="margin:0;font-size:20px">A GitHub App is a bot account. It gets a new short-lived key each run and can only touch one repo.</h3>
   </div>
   <div class="task-card" style="padding:12px 16px">
-    <h3 style="margin:0;font-size:20px">Since today, if a run fails, it opens an alert.</h3>
+    <h3 style="margin:0;font-size:20px">If a run fails, it opens an alert.</h3>
   </div>
 </div>
 

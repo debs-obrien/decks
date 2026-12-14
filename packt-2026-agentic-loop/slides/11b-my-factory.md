@@ -6,7 +6,6 @@ class: devsum-slide
 <div class="slide-inner">
 
 <h2 style="font-size:32px;margin-bottom:4px">My factory for debbie.codes</h2>
-<p class="lede" style="margin-bottom:10px;font-size:18px">Hunt, fix, review and QA run today. Publishing on its own is built but has not run yet.</p>
 
 <div class="factory-grid">
   <div class="task-card" style="border-top:3px solid var(--red)">

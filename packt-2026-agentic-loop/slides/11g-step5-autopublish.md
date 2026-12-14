@@ -13,7 +13,6 @@ class: devsum-slide
   <img src="../public/proof/step5-publish-merge-workflow-merge-gate.png" alt="publish-merge.yml merge job gates: eligible, trusted_qa, main checkout only" />
 </div>
 
-<p style="text-align:center;font-size:16px;font-weight:700;color:#b45309;margin:8px 0 0">Not run yet: the publish merge step is being fixed, then the first real video goes through it.</p>
 
 </div>
 

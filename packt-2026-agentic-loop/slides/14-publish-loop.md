@@ -6,7 +6,6 @@ class: devsum-slide
 <div class="slide-inner">
 
 <h2 style="font-size:32px;margin-bottom:6px">How a change gets to my site</h2>
-<p class="lede" style="margin-bottom:12px;font-size:20px">Built and merged today. Not live until its first run passes.</p>
 
 <div class="card-stack" style="max-width:980px;margin:0 auto 14px;gap:10px">
   <div class="task-card" style="padding:12px 16px">

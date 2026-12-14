@@ -151,10 +151,6 @@ src: ./slides/16-second-agent.md
 ---
 
 ---
-src: ./slides/17-live-result-todo.md
----
-
----
 src: ./slides/22-starter-template.md
 ---
 

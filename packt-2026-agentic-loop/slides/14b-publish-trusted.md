@@ -27,8 +27,7 @@ class: devsum-slide
     </div>
   </div>
 
-  <p class="footer-note" style="margin-top:14px;text-align:center">Built, not yet run on real content.</p>
-</div>
+  </div>
 
 </div>
 

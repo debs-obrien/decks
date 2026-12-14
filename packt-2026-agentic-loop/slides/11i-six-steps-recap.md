@@ -12,7 +12,7 @@ class: devsum-slide
   <div class="check-item"><span>☐</span> A fix comes with a test</div>
   <div class="check-item"><span>☐</span> QA against written rules</div>
   <div class="check-item"><span>☐</span> Alerts when scheduled jobs fail</div>
-  <div class="check-item"><span>☐</span> Auto-publish for new content only (built, not run yet)</div>
+  <div class="check-item"><span>☐</span> Auto-publish for new content only</div>
   <div class="check-item"><span>☐</span> A person says yes to risk</div>
 </div>
 

@@ -6,7 +6,7 @@ class: devsum-slide
 <div class="slide-inner step-slide">
 
 <h2 style="font-size:28px;margin-bottom:2px">Step 4: Alerts when jobs fail</h2>
-<p style="font-size:18px;font-weight:700;color:#091a28;margin:0 0 6px;max-width:1040px;line-height:1.3">Since today, scheduled jobs (bug hunt, bug fix, and a weekly test on the live site) open an alert issue when they fail.</p>
+<p style="font-size:18px;font-weight:700;color:#091a28;margin:0 0 6px;max-width:1040px;line-height:1.3">Scheduled jobs (bug hunt, bug fix, and a weekly test on the live site) open an alert issue when they fail.</p>
 
 <div class="shot-wrap">
   <img src="../public/proof/step4-ci-alert-issue-755.png" alt="GitHub ci-alert issue opened by scheduled-failure-alert after an Endform failure" />
