@@ -6,10 +6,7 @@ class: devsum-slide
 <div class="slide-inner center title-glow">
 
 <p style="font-size:28px;color:var(--text-dim);margin:0 0 12px">Thanks</p>
-<h1 class="gradient-text" style="font-size:64px;margin:0 0 18px;letter-spacing:-1.5px">debbie.codes</h1>
-<p style="font-size:26px;color:var(--text-dim);max-width:760px;margin:0 auto 28px">
-  Build a small loop. Check it worked.
-</p>
+<h1 class="gradient-text" style="font-size:64px;margin:0 0 28px;letter-spacing:-1.5px">debbie.codes</h1>
 
 <div class="about-links" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
   <span class="thank-link">debbie.codes</span>
@@ -21,8 +18,7 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, THANKS
-- Rough timing: 28:45 to 30:00.
-- Soft close stays plain. The hard repeated line already landed on cold open and recap.
-- No PR dumps. No link walls.
-- Offer Q and A.
+- Rough timing: 23:10 to 24:00.
+- Thanks. Links: debbie.codes, github / debs-obrien, x / debs_obrien.
+- Offer questions.
 -->

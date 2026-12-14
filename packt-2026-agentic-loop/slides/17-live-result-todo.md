@@ -6,9 +6,9 @@ class: devsum-slide
 <div class="slide-inner center">
 
 <div class="todo-box">
-  <div class="todo-badge">Next</div>
-  <p class="todo-title">First live run is next</p>
-  <p class="todo-sub">Reviewed by two agents so far. Final review still running. A new video will be the first change through it.</p>
+  <div class="todo-badge">Status</div>
+  <p class="todo-title">Not live yet</p>
+  <p class="todo-sub">The final review is still running. A new video will be the first change through it.</p>
 </div>
 
 </div>
@@ -19,8 +19,8 @@ class: devsum-slide
   margin: 0 auto;
   padding: 40px 36px;
   border-radius: 18px;
-  border: 3px dashed rgba(245, 158, 11, 0.55);
-  background: rgba(245, 158, 11, 0.06);
+  border: 3px dashed rgba(180, 83, 9, 0.45);
+  background: rgba(180, 83, 9, 0.06);
   text-align: center;
 }
 .todo-badge {
@@ -29,8 +29,8 @@ class: devsum-slide
   font-size: 16px;
   font-weight: 800;
   letter-spacing: 2px;
-  color: #000;
-  background: var(--orange);
+  color: #fff;
+  background: var(--brand);
   padding: 6px 14px;
   border-radius: 8px;
   margin-bottom: 18px;
@@ -38,7 +38,7 @@ class: devsum-slide
 .todo-title {
   font-size: 36px;
   font-weight: 850;
-  color: var(--text);
+  color: var(--dark-navy);
   margin: 0 0 14px;
   line-height: 1.15;
 }
@@ -51,11 +51,10 @@ class: devsum-slide
 </style>
 
 <!--
-PRESENTER NOTES, LIVE RESULT / NEXT
-- Rough timing: 21:00 to 22:00.
-- Stage body: Reviewed by two agents so far. Final review still running. A new video will be the first change through it.
-- Do not say tests green, review done, shipped, or published. Nothing has gone through the loop yet.
-- Every review round found new blockers. The fixes are in, and the final re-review is still running.
+PRESENTER NOTES, STATUS
+- Rough timing: 17:30 to 18:00.
+- Not live yet. The final review is still running.
+- A new video will be the first change through it.
+- Nothing has published through the loop yet.
 - Prep links only (not on stage): https://github.com/debs-obrien/debbie.codes/pull/754 and https://github.com/debs-obrien/debbie.codes/pull/751
-- If I have a real result by then, drop it in here instead.
 -->

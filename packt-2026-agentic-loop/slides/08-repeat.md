@@ -7,7 +7,7 @@ class: devsum-slide
 
 <span class="title-badge">Step 5</span>
 <h2 style="margin-top:10px">Repeat</h2>
-<p class="lede" style="margin-bottom:28px">Same trigger. Same check. Next time, fewer silent failures.</p>
+<p class="lede" style="margin-bottom:28px">It runs again on the next trigger.</p>
 
 <div class="diagram-chain" style="max-width:1000px">
   <div class="diagram-node blue"><div class="label">Trigger</div></div>
@@ -25,7 +25,7 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, REPEAT
-- Rough timing: 8:15 to 9:00.
-- When something fails silently, turn that into a check next time. Don't just "try harder".
-- This is the bridge into always-on agents.
+- Rough timing: 7:00 to 7:45.
+- Same loop runs again on the next trigger.
+- Next slides: always-on agents and the building blocks around the loop.
 -->

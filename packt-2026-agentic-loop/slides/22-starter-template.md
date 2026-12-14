@@ -6,7 +6,7 @@ class: devsum-slide
 <div class="slide-inner">
 
 <h2 style="font-size:36px;margin-bottom:8px">Starter template</h2>
-<p class="lede" style="margin-bottom:10px">Copy this. Fill in your names. No secrets.</p>
+<p class="lede" style="margin-bottom:10px">Copy this and fill in your own values. Never put secrets in it.</p>
 
 <pre class="code-block" style="font-size:18px;line-height:1.55;max-width:980px;margin:0 auto">
 <span class="cm"># loop.yml</span>
@@ -24,7 +24,7 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, STARTER TEMPLATE
-- Rough timing: 27:00 to 28:00.
-- Walk the fields quickly. Emphasize check and human_gate.
-- No real tokens, keys, or repo secrets on this slide.
+- Rough timing: 21:30 to 22:15.
+- Copy the template and fill in your own values.
+- Never put secrets in it.
 -->

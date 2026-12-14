@@ -5,24 +5,21 @@ class: devsum-slide
 
 <div class="slide-inner center">
 
-<h2 style="margin-bottom:18px">Why the check matters</h2>
-
-<p class="statement" style="font-size:44px;max-width:980px">
-  A job can finish green<br>
-  and still do nothing useful.
+<p class="statement" style="font-size:40px;max-width:1000px">
+  A green check means the job finished. It doesn't mean it did the work.
 </p>
 
-<p class="statement-sub" style="margin-top:28px;max-width:820px">
-  Nine red Sundays. A daily fix that stayed green while doing nothing.
+<p class="statement-sub" style="margin-top:28px;max-width:900px">
+  My weekly bug hunt failed for 9 weeks with an expired token, and a daily job stayed green while doing nothing.
 </p>
 
 </div>
 
 <!--
 PRESENTER NOTES, WHY THE CHECK MATTERS
-- Rough timing: 13:00 to 14:15.
-- Do not put the green line back on this slide. It already landed on cold open and lands again on recap.
-- In notes I can still say: green means it finished, not that it happened.
-- A failure alert cannot fire for a run that never started. Heartbeat matters.
-- This morning the 10:11 rerun really hunted. Say "this morning", not "later".
+- Rough timing: 11:15 to 12:15.
+- A green check means the job finished. It doesn't mean it did the work.
+- Fact: my weekly bug hunt failed for 9 weeks with an expired token.
+- Fact: a daily job stayed green while doing nothing.
+- No clock times on stage.
 -->

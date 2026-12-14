@@ -6,7 +6,7 @@ class: devsum-slide
 <div class="slide-inner prim-slide">
 
 <h2 style="font-size:38px;margin-bottom:6px">Five building blocks</h2>
-<p class="lede" style="margin-bottom:18px">From Anthropic's always-on write-up. Mapped onto the loop.</p>
+<p class="lede" style="margin-bottom:18px">From Anthropic's article on always-on agents.</p>
 
 <div class="prim-grid">
   <div class="prim-card" style="border-color:var(--blue)">
@@ -84,11 +84,9 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, FIVE BUILDING BLOCKS
-- Rough timing: 10:15 to 12:00.
-- Source: Anthropic, "Building always-on agents". Names checked: event inbox, timers, memory, permissions, outbox.
-- Say "building blocks" on stage, not "primitives".
-- Walk left to right. One sentence each.
-- Outbox: start quiet. Only ping me when something fails twice or goes missing.
+- Rough timing: 9:00 to 10:30.
+- Source: Anthropic, "Building always-on agents": https://claude.com/resources/articles/building-always-on-agents
+- Cards: event inbox, timers, memory, permissions, outbox.
+- Say "building blocks" on stage.
 - Permissions: short-lived tokens. Do not claim the whole loop is PAT-free. Copilot steps still use a PAT.
-- Heartbeat = a check that scheduled runs actually started.
 -->

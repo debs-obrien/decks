@@ -5,18 +5,17 @@ class: devsum-slide
 
 <div class="slide-inner">
 
-<h2 style="font-size:36px;margin-bottom:8px">Checklist · 2</h2>
-<p class="lede" style="margin-bottom:12px;font-size:22px">The bits that keep green honest.</p>
+<h2 style="font-size:36px;margin-bottom:16px">Checklist: safety</h2>
 
 <div class="check-grid">
-  <div class="check-item"><span>☐</span> Human gate</div>
+  <div class="check-item"><span>☐</span> A person approves risky steps</div>
   <div class="check-item"><span>☐</span> Second agent review</div>
-  <div class="check-item"><span>☐</span> No PR code with secrets</div>
-  <div class="check-item"><span>☐</span> Merge pinned to commit</div>
-  <div class="check-item"><span>☐</span> Required check + ruleset</div>
-  <div class="check-item"><span>☐</span> Secrets in a main-only environment</div>
-  <div class="check-item"><span>☐</span> Allowlist added files only</div>
-  <div class="check-item"><span>☐</span> Heartbeat for missing runs</div>
+  <div class="check-item"><span>☐</span> No secrets where PR code runs</div>
+  <div class="check-item"><span>☐</span> Merge the exact commit you tested</div>
+  <div class="check-item"><span>☐</span> One required check and a branch ruleset</div>
+  <div class="check-item"><span>☐</span> Secrets only for main's workflows</div>
+  <div class="check-item"><span>☐</span> Bot can only add allowed files</div>
+  <div class="check-item"><span>☐</span> Alert when a run doesn't start</div>
 </div>
 
 </div>
@@ -37,14 +36,14 @@ class: devsum-slide
   padding: 12px 16px;
   font-size: 18px;
   font-weight: 700;
-  color: var(--text);
+  color: var(--dark-navy);
   display: flex;
   align-items: center;
   gap: 12px;
   line-height: 1.25;
 }
 .check-item span {
-  color: var(--accent);
+  color: var(--brand);
   font-size: 24px;
   font-weight: 900;
   width: 28px;
@@ -54,8 +53,7 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, CHECKLIST 2
-- Rough timing: 26:40 to 27:20.
-- These are the trust-boundary rules from the publish design.
-- SHA = commit fingerprint. "Merge pinned to commit" means that SHA.
-- Never run PR code where secrets live = the untrusted / trusted split.
+- Rough timing: 21:00 to 21:30.
+- These are the safety rules from the publish design.
+- Secrets only for main's workflows. No secrets where PR code runs.
 -->

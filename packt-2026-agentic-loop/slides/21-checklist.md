@@ -5,16 +5,15 @@ class: devsum-slide
 
 <div class="slide-inner">
 
-<h2 style="font-size:36px;margin-bottom:8px">Checklist · 1</h2>
-<p class="lede" style="margin-bottom:12px;font-size:22px">Keep this. Build one loop.</p>
+<h2 style="font-size:36px;margin-bottom:16px">Checklist</h2>
 
 <div class="check-grid">
   <div class="check-item"><span>☐</span> One trigger</div>
   <div class="check-item"><span>☐</span> One job</div>
-  <div class="check-item"><span>☐</span> Check that proves it</div>
-  <div class="check-item"><span>☐</span> Pass / retry / stop</div>
+  <div class="check-item"><span>☐</span> A check that proves it happened</div>
+  <div class="check-item"><span>☐</span> Pass, retry or stop</div>
   <div class="check-item"><span>☐</span> Retry cap</div>
-  <div class="check-item"><span>☐</span> Least-privilege bot</div>
+  <div class="check-item"><span>☐</span> Bot with limited access</div>
   <div class="check-item"><span>☐</span> Short-lived tokens</div>
   <div class="check-item"><span>☐</span> Alert on failure</div>
 </div>
@@ -37,13 +36,13 @@ class: devsum-slide
   padding: 12px 16px;
   font-size: 20px;
   font-weight: 700;
-  color: var(--text);
+  color: var(--dark-navy);
   display: flex;
   align-items: center;
   gap: 12px;
 }
 .check-item span {
-  color: var(--accent);
+  color: var(--brand);
   font-size: 24px;
   font-weight: 900;
   width: 28px;
@@ -53,7 +52,7 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, CHECKLIST 1
-- Rough timing: 26:00 to 26:40.
-- Pause for photos.
-- Start with the first four. Safety continues next.
+- Rough timing: 20:30 to 21:00.
+- Start with trigger, task, check, and decide.
+- Safety items continue on the next slide.
 -->

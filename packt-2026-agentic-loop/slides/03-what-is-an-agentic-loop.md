@@ -5,8 +5,8 @@ class: devsum-slide
 
 <div class="slide-inner center">
 
-<h2 style="margin-bottom:8px">What is a loop?</h2>
-<p class="lede" style="margin-bottom:18px">Do a job. Check it worked. Decide what next. Do it again.</p>
+<h2 style="margin-bottom:8px">What is an agentic loop?</h2>
+<p class="lede" style="margin-bottom:18px">An agent does a task, checks the result, and decides what to do next.</p>
 
 <div class="loop-ring" aria-hidden="true">
   <div class="loop-node n1"><span class="num">1</span><span class="lab">Trigger</span></div>
@@ -103,11 +103,8 @@ class: devsum-slide
 </style>
 
 <!--
-PRESENTER NOTES, WHAT IS A LOOP
-- Rough timing: 2:30 to 4:00.
-- Plain version: do a job, check it worked, decide what next, do it again.
-- Simon Willison: an LLM agent runs tools in a loop to achieve a goal. Keep that light.
-- Five steps. One idea each. Walk the circle clockwise.
-- I say "check" on stage, not "verify". Same idea.
-- Canary (when it comes up later) = a planted bug that proves the hunter can hunt.
+PRESENTER NOTES, WHAT IS AN AGENTIC LOOP
+- Rough timing: 0:50 to 2:30.
+- An agent does a task, checks the result, and decides what to do next.
+- Walk the five steps on the ring: trigger, act, check, decide, repeat.
 -->

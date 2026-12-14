@@ -6,7 +6,7 @@ class: devsum-slide
 <div class="slide-inner center">
 
 <h2 style="margin-bottom:12px">Further reading</h2>
-<p class="lede" style="margin-bottom:28px">Two pages before you wire secrets into a loop.</p>
+<p class="lede" style="margin-bottom:28px">Read these before you give a loop any secrets.</p>
 
 <div class="card-stack" style="max-width:920px;margin:0 auto;text-align:left;gap:16px">
   <div class="task-card" style="border-left:4px solid var(--orange)">
@@ -25,6 +25,8 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, FURTHER READING
-- Rough timing: 28:20 to 28:45.
-- Point people at these two if they ask how to keep PR code away from secrets.
+- Rough timing: 22:45 to 23:10.
+- Read these before you give a loop any secrets.
+- https://securitylab.github.com/resources/github-actions-preventing-pwn-requests/
+- https://docs.github.com/en/actions/reference/security/secure-use
 -->

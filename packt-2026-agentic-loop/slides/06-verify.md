@@ -7,28 +7,24 @@ class: devsum-slide
 
 <span class="title-badge">Step 3</span>
 <h2 style="margin-top:10px">Check it worked</h2>
-<p class="lede">Finished is not the same as happened.</p>
+<p class="lede">How you know the task really happened.</p>
 
 <div class="card-row" style="margin-top:20px">
   <div class="task-card" style="border-top:3px solid var(--red)">
-    <span class="task-id" style="color:var(--red)">Weak</span>
-    <h3>Exit code 0</h3>
-    <p>Green, but maybe idle.</p>
+    <span class="task-id" style="color:var(--red)">Not enough</span>
+    <h3>The job finished without errors.</h3>
   </div>
   <div class="task-card" style="border-top:3px solid var(--accent)">
-    <span class="task-id" style="color:var(--accent)">Strong</span>
-    <h3>Proof</h3>
-    <p>Pages visited. Live smoke after deploy.</p>
+    <span class="task-id" style="color:var(--accent)">Better</span>
+    <h3>Proof, like the pages it visited or a test passing on the live site.</h3>
   </div>
 </div>
 
 </div>
 
 <!--
-PRESENTER NOTES, VERIFY / CHECK
-- Rough timing: 6:00 to 7:15. Spend time here. This is the heart of the talk.
-- False green: job skips work and still succeeds. Or permissions deny the site and the job still passes.
-- Strong check: proof of work, red before green, live smoke after deploy.
-- Smoke test = a short live check that the key pages still work.
-- A check the agent can run itself, and that can fail.
+PRESENTER NOTES, CHECK
+- Rough timing: 4:30 to 6:00.
+- Finished without errors is not enough. You need proof the task happened.
+- Examples of proof: pages visited, a test on the live site.
 -->

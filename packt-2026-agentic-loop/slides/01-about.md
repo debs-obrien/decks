@@ -9,13 +9,11 @@ class: devsum-slide
 <img src="../public/images/debbie.png" alt="Debbie O'Brien" />
 </div>
 <div class="about-text">
-<span class="title-badge">Hi, I'm</span>
 <h1>Debbie O&rsquo;Brien</h1>
-<p class="about-role">Developer Educator · debbie.codes</p>
+<p class="about-role">Developer Educator</p>
 <ul class="feature-list about-list">
-<li><span class="icon">🧪</span><span>I teach testing and agents</span></li>
-<li><span class="icon">🔁</span><span>I build this stuff on my own site</span></li>
-<li><span class="icon">🎤</span><span>Today: how a loop works, and how you can build one</span></li>
+<li><span>I teach testing and AI agents.</span></li>
+<li><span>I use agents on my own site, debbie.codes.</span></li>
 </ul>
 <div class="about-links">
 <span class="thank-link">debbie.codes</span>
@@ -48,11 +46,8 @@ class: devsum-slide
   height: 260px;
   border-radius: 50%;
   object-fit: cover;
-  border: 4px solid rgba(46,173,51,.45);
-  box-shadow: 0 20px 60px rgba(46, 173, 51, 0.25);
-}
-.about-text .title-badge {
-  margin-bottom: 14px;
+  border: 4px solid rgba(216, 0, 45, 0.45);
+  box-shadow: 0 16px 40px rgba(216, 0, 45, 0.18);
 }
 .about-text h1 {
   font-size: 52px;
@@ -68,6 +63,9 @@ class: devsum-slide
   font-size: 22px;
   gap: 12px;
 }
+.about-list li {
+  color: var(--text);
+}
 .about-links {
   display: flex;
   gap: 12px;
@@ -78,7 +76,7 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, ABOUT
-- Keep this short, about 30 seconds. Rough timing: 0:20 to 0:50.
-- Developer educator. debbie.codes. No employer names.
-- One line on who I am, then into the story.
+- Rough timing: 0:20 to 0:50.
+- Developer Educator. I teach testing and AI agents. I use agents on debbie.codes.
+- No employer names.
 -->

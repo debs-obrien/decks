@@ -38,26 +38,20 @@ aspectRatio: "16/9"
 <div style="display:flex;flex-direction:column;align-items:center;gap:8px">
   <div class="title-badge">Packt Keynote · Airmeet · 14 Dec 2026</div>
   <h1 class="gradient-text" style="font-size:64px;margin:18px 0 14px;letter-spacing:-1.5px">Build Your Own<br>Agentic Loop</h1>
-  <p style="font-size:28px;color:var(--text-dim);margin:0 auto;max-width:820px">Trigger. Act. Check. Decide. Repeat.</p>
+  <p style="font-size:28px;color:var(--text-dim);margin:0 auto;max-width:820px">Trigger, act, check, decide, repeat</p>
 </div>
 
 </div>
 
 <!--
 PRESENTER NOTES, COVER
-- Hold 5 to 10 seconds. Smile. Let the title land.
 - Rough timing: 0:00 to 0:20.
-- Do not open with thanks. Cold open is next after About.
-- Organised by Aaron Lazar. 30 minutes. Teaching talk, not a product pitch.
-- Emoji strip removed on purpose. Keep the stage calm.
+- Title and subtitle only. Then About.
+- Packt keynote on Airmeet. Organised by Aaron Lazar. 30 minutes.
 -->
 
 ---
 src: ./slides/01-about.md
----
-
----
-src: ./slides/02-cold-open.md
 ---
 
 ---

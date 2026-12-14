@@ -6,18 +6,20 @@ class: devsum-slide
 <div class="slide-inner">
 
 <span class="title-badge">Build your own · 3</span>
-<h2 style="margin-top:10px">Make it safe overnight</h2>
-<p class="lede">Three trust habits. The full list is next.</p>
+<h2 style="margin-top:10px">Make it safe</h2>
 
-<div class="card-row" style="margin-top:22px;gap:16px">
-  <div class="task-card" style="border-left:4px solid var(--blue)">
-    <h3>Bot identity and alerts</h3>
+<div class="card-row" style="margin-top:28px;gap:14px;flex-wrap:wrap">
+  <div class="task-card" style="border-left:4px solid var(--blue);flex:1 1 40%">
+    <h3>Give the bot its own account with limited access.</h3>
   </div>
-  <div class="task-card" style="border-left:4px solid var(--orange)">
-    <h3>Human gate. Secrets only for main's workflows.</h3>
+  <div class="task-card" style="border-left:4px solid var(--orange);flex:1 1 40%">
+    <h3>Keep secrets away from untrusted code.</h3>
   </div>
-  <div class="task-card" style="border-left:4px solid var(--accent)">
-    <h3>Second agent reviews the first</h3>
+  <div class="task-card" style="border-left:4px solid var(--purple);flex:1 1 40%">
+    <h3>A person approves anything you can't undo.</h3>
+  </div>
+  <div class="task-card" style="border-left:4px solid var(--accent);flex:1 1 40%">
+    <h3>A second agent reviews the work.</h3>
   </div>
 </div>
 
@@ -25,15 +27,10 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, BUILD 3
-- Rough timing: 24:30 to 26:00.
-- Keep this short on stage. Full checklist is the next two slides.
-- 5 Least-privilege bot identity
-- 6 Alert on failure. Heartbeat for missing runs.
-- 7 Human gate. Allowlist added files only.
-- 8 Never run PR code where secrets live.
-- 9 Merge pinned to the tested commit SHA.
-- 10 Required check. Secrets only for main's workflows.
-- 11 Second agent reviews the first
-- Branch ruleset + required check. Secrets in an environment limited to main.
-- Second agent is not optional once the first agent can change the checks.
+- Rough timing: 19:30 to 20:30.
+- Give the bot its own account with limited access.
+- Keep secrets away from untrusted code.
+- A person approves anything you can't undo.
+- A second agent reviews the work.
+- Full checklist is on the next two slides.
 -->

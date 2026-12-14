@@ -6,16 +6,16 @@ class: devsum-slide
 <div class="slide-inner center">
 
 <h2>Always-on agents</h2>
-<p class="lede">The same loop, running when I'm not there.</p>
+<p class="lede">Agents that run on a trigger or a schedule, without me starting them.</p>
 
 <div class="card-row" style="max-width:960px;margin:28px auto 0;gap:20px">
   <div class="task-card" style="text-align:left">
-    <span class="task-id">With me there</span>
-    <h3>I catch the 401</h3>
+    <span class="task-id">When I run it</span>
+    <h3>I see when it fails.</h3>
   </div>
   <div class="task-card" style="text-align:left;border-color:var(--accent)">
-    <span class="task-id" style="color:var(--accent)">Always on</span>
-    <h3>The loop has to notice itself</h3>
+    <span class="task-id" style="color:var(--accent)">When it runs on its own</span>
+    <h3>It has to tell me when it fails.</h3>
   </div>
 </div>
 
@@ -27,9 +27,8 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, ALWAYS-ON
-- Rough timing: 9:00 to 10:15.
-- Always-on is not a smarter model. It is the loop plus the stuff around it so it can run unattended.
-- Harness (say once in notes, not on stage) = the surrounding system that runs the loop.
+- Rough timing: 7:45 to 9:00.
+- Always-on means it starts on a trigger or schedule without me.
+- If I start it, I see failures. If it runs alone, it has to tell me when it fails.
 - Source: https://claude.com/resources/articles/building-always-on-agents
-- Next slide maps the five building blocks: event inbox, timers, memory, permissions, outbox.
 -->

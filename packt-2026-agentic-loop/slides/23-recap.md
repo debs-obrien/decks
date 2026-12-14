@@ -6,7 +6,7 @@ class: devsum-slide
 <div class="slide-inner center">
 
 <h2 style="margin-bottom:8px">Recap</h2>
-<p class="lede" style="margin-bottom:12px">Trigger. Act. Check. Decide. Repeat.</p>
+<p class="lede" style="margin-bottom:12px">Trigger, act, check, decide, repeat.</p>
 
 <div class="loop-ring" aria-hidden="true">
   <div class="loop-node n1"><span class="num">1</span><span class="lab">Trigger</span></div>
@@ -22,8 +22,8 @@ class: devsum-slide
   <div class="loop-arrow a51">→</div>
 </div>
 
-<p style="font-size:28px;font-weight:800;margin-top:10px;max-width:900px;margin-left:auto;margin-right:auto">
-  Green means it finished. <span class="orange">Not that it happened.</span>
+<p style="font-size:28px;font-weight:800;margin-top:10px;max-width:900px;margin-left:auto;margin-right:auto;color:var(--dark-navy)">
+  Check that it worked, not just that it finished.
 </p>
 
 </div>
@@ -43,8 +43,8 @@ class: devsum-slide
   width: 110px;
   height: 110px;
   border-radius: 50%;
-  background: rgba(46,173,51,.12);
-  border: 2px solid rgba(46,173,51,.45);
+  background: rgba(15, 122, 58, 0.1);
+  border: 2px solid rgba(15, 122, 58, 0.4);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -66,6 +66,7 @@ class: devsum-slide
   justify-content: center;
   gap: 2px;
   z-index: 2;
+  box-shadow: 0 2px 4px -1px rgba(9, 26, 40, 0.06);
 }
 .loop-node .num {
   font-size: 16px;
@@ -78,6 +79,7 @@ class: devsum-slide
   font-size: 24px;
   font-weight: 850;
   line-height: 1;
+  color: var(--dark-navy);
 }
 .loop-node.n1 { left: 170px; top: 12px; border-color: var(--blue); }
 .loop-node.n2 { right: 6px; top: 140px; border-color: var(--purple); }
@@ -108,7 +110,7 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, RECAP
-- Rough timing: 28:00 to 28:30.
-- Circle once more. Land the one-liner.
-- Always-on = this loop without me there, with inbox, timers, memory, permissions, outbox.
+- Rough timing: 22:15 to 22:45.
+- Trigger, act, check, decide, repeat.
+- Check that it worked, not just that it finished.
 -->

@@ -7,21 +7,22 @@ class: devsum-slide
 
 <span class="title-badge">Step 4</span>
 <h2 style="margin-top:10px">Decide</h2>
-<p class="lede">Pass, retry, or stop and ask me.</p>
+<p class="lede">What happens after the check.</p>
 
 <div class="diagram-chain" style="margin-top:30px">
   <div class="diagram-node green">
     <div class="label">Pass</div>
+    <div class="sub">carry on</div>
   </div>
   <div class="diagram-arrow" style="font-size:22px">or</div>
   <div class="diagram-node orange">
     <div class="label">Retry</div>
-    <div class="sub">cap it</div>
+    <div class="sub">with a limit</div>
   </div>
   <div class="diagram-arrow" style="font-size:22px">or</div>
   <div class="diagram-node red">
     <div class="label">Stop</div>
-    <div class="sub">ask a human</div>
+    <div class="sub">ask a person</div>
   </div>
 </div>
 
@@ -29,7 +30,7 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, DECIDE
-- Rough timing: 7:15 to 8:15.
-- My publish loop is designed to open a revert PR after two real smoke failures, then wait for me.
-- Irreversible steps wait for a person. Keep that plain. No slogan.
+- Rough timing: 6:00 to 7:00.
+- After the check: pass and carry on, retry with a limit, or stop and ask a person.
+- Anything I can't undo should wait for a person.
 -->

@@ -5,8 +5,8 @@ class: devsum-slide
 
 <div class="slide-inner">
 
-<h2 style="font-size:32px;margin-bottom:4px">A publish loop for debbie.codes</h2>
-<p class="lede" style="margin-bottom:10px;font-size:20px">Built today. Not merged yet. Final review still running.</p>
+<h2 style="font-size:32px;margin-bottom:4px">Example: a publish loop for my site</h2>
+<p class="lede" style="margin-bottom:10px;font-size:20px">Not merged yet. The final review is still running.</p>
 
 <div class="pub-wrap">
   <p class="trust-top">Untrusted: no secrets</p>
@@ -103,19 +103,13 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, PUBLISH LOOP
-- Rough timing: 16:00 to 18:00.
-- Title meaning: the design for a publish loop on debbie.codes. Built today. Not merged yet. Final review still running. Nothing has published through it.
-- It is designed to run the lane below (say "is designed to", not "does"). Never claim it has shipped or gone live.
-- Trust boundary reads top/bottom: Untrusted above the dashed line over Eligibility and Preview QA. Trusted below it over Bot merge and Live check.
-- Untrusted = PR check, no secrets. Trusted = main's code, App key in a protected environment.
-- Box 1: New files only (video or podcast from me).
-- Box 3: Only if QA passed for this exact commit. Merge pinned to that SHA.
-- Box 4: Designed to wait for production to serve the merge (or later). Step name is "Live check"; that is the plan, not a result.
-- Fail: After 2 real smoke failures: revert PR plus alert issue, then it waits for my yes. A deploy timeout only alerts.
-- Only new video or podcast files from me. Anything else waits for a human.
-- SHA = a commit fingerprint.
-- Smoke test = a short live check that the key pages still work after deploy.
-- Deploy preview = the Netlify preview for that PR commit before merge.
-- Bot lane = the changes the bot is allowed to handle without me.
-- Worked example (future first run): A new video PR adds one video file and a thumbnail. It's eligible. Preview QA checks the YouTube ID is real, images load and accessibility passes. The bot would merge that exact commit, then a smoke test would run on the live site.
+- Rough timing: 13:30 to 15:30.
+- Example of a publish loop for my site. Not merged yet. The final review is still running.
+- Nothing has published through the loop yet. Say "is designed to", not that it already does.
+- Trust boundary top/bottom: Untrusted above the dashed line over Eligibility and Preview QA. Trusted below over Bot merge and Live check.
+- Untrusted = no secrets. Trusted = main's code.
+- Box 1: New files only.
+- Box 3: Merge pinned to that commit.
+- Box 4: Live check after production serves it. That is the plan, not a result.
+- On fail twice: revert PR, alert me, wait for my yes.
 -->
