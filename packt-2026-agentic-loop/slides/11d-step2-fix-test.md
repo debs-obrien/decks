@@ -7,7 +7,7 @@ class: devsum-slide
 
 <h2 style="font-size:28px;margin-bottom:2px">Step 2: A fix with a test</h2>
 <p style="font-size:18px;font-weight:700;color:#091a28;margin:0 0 2px;max-width:1040px">Every bug fix comes with a test that fails before the fix and passes after.</p>
-<p style="font-size:16px;color:#4a6a82;margin:0 0 6px;max-width:1040px">So the same bug cannot silently come back.</p>
+<p style="font-size:16px;color:#4a6a82;margin:0 0 6px;max-width:1040px">That way a later check catches it if the bug returns.</p>
 
 <div class="shot-wrap">
   <img src="../public/proof/step2-pr742-regression-test.png" alt="Pull request 742 adding regression test in tests/webmcp.spec.ts" />

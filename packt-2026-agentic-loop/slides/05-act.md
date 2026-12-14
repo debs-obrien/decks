@@ -16,7 +16,7 @@ class: devsum-slide
   </div>
   <div class="task-card" style="border-left:4px solid var(--blue)">
     <span class="task-id" style="color:var(--blue)">Tip</span>
-    <h3>Keep it to one clear task, or you can't check it.</h3>
+    <h3>I keep it to one clear task so I can check the result.</h3>
   </div>
 </div>
 
@@ -25,6 +25,6 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, ACT
 - Rough timing: 6:00 to 7:00.
-- One task per loop. If the task is unclear, you can't check it.
+- One task per loop. I keep it clear so I can check the result.
 - My hunt opens the live site and files issues. My fix picks one issue and opens a pull request.
 -->

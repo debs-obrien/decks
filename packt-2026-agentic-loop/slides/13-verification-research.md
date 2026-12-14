@@ -11,12 +11,12 @@ class: devsum-slide
   <div class="task-card" style="padding:18px 20px">
     <span class="task-id">Lauren Tan</span>
     <h3 style="font-size:22px;margin:8px 0 0;line-height:1.3">"The most critical skill ... is a high quality verification skill."</h3>
-    <p style="margin:10px 0 0;font-size:18px">Why it matters: the check is the hard part, not writing the code.</p>
+    <p style="margin:10px 0 0;font-size:18px">Why it matters: I spend most of the work on the check, not on writing the change.</p>
   </div>
   <div class="task-card" style="padding:18px 20px">
     <span class="task-id" style="color:var(--orange)">Kent C. Dodds</span>
-    <h3 style="font-size:22px;margin:8px 0 0;line-height:1.3">Writing code is easy. Trusting what ships is hard.</h3>
-    <p style="margin:10px 0 0;font-size:18px">Why it matters: trust comes from proof, not from a green exit code.</p>
+    <h3 style="font-size:22px;margin:8px 0 0;line-height:1.3">His talk is about getting agents to build, verify, and ship safely.</h3>
+    <p style="margin:10px 0 0;font-size:18px">Why it matters: I trust a change when I have proof, not only when the job exits cleanly.</p>
   </div>
 </div>
 

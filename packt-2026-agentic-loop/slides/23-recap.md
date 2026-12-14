@@ -23,7 +23,7 @@ class: devsum-slide
 </div>
 
 <p style="font-size:26px;font-weight:800;margin-top:8px;max-width:900px;margin-left:auto;margin-right:auto;color:var(--dark-navy)">
-  Check that it worked, not just that it finished.
+  I check that the work happened, not only that the job finished.
 </p>
 
 </div>
@@ -110,5 +110,5 @@ class: devsum-slide
 PRESENTER NOTES, RECAP
 - Rough timing: 27:20 to 28:10.
 - Trigger, act, check, decide, repeat.
-- Check that it worked, not just that it finished.
+- I check that the work happened, not only that the job finished.
 -->

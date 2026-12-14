@@ -7,7 +7,7 @@ class: devsum-slide
 
 <h2 style="font-size:28px;margin-bottom:2px">Step 3: QA against my rules</h2>
 <p style="font-size:18px;font-weight:700;color:#091a28;margin:0 0 2px;max-width:1040px">A QA agent checks the preview against my written rules before anything is called done.</p>
-<p style="font-size:16px;color:#4a6a82;margin:0 0 6px;max-width:1040px">Green CI is not enough. The page has to match what I asked for.</p>
+<p style="font-size:16px;color:#4a6a82;margin:0 0 6px;max-width:1040px">I also need the page to match what I asked for, not only a passing job.</p>
 
 <div class="shot-wrap">
   <img src="../public/proof/step3-qa-review-pr757-sheet.png" alt="QA contact sheet comparing preview 757 to production for Coffee with Debbie" />
@@ -38,6 +38,6 @@ class: devsum-slide
 PRESENTER NOTES, STEP 3
 - Rough timing: 14:00 to 14:40.
 - What: a QA agent compares the preview to the live site against my rules.
-- Why: green checks are not enough. I need proof the page looks right.
+- Why: I also need the page to match what I asked for, not only a passing job.
 - Visual: real contact sheet for pull request 757. Preview versus production. Amazon Music button marked as new.
 -->

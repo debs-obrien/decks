@@ -19,7 +19,7 @@ class: devsum-slide
   </div>
   <div class="prim-card" style="border-color:var(--purple)">
     <div class="prim-name">Memory</div>
-    <p>Keep links to work, not secret copies.</p>
+    <p>Keep links to the work. Do not store secret copies.</p>
   </div>
   <div class="prim-card" style="border-color:var(--accent)">
     <div class="prim-name">Permissions</div>
@@ -27,7 +27,7 @@ class: devsum-slide
   </div>
   <div class="prim-card" style="border-color:var(--pink)">
     <div class="prim-name">Outbox</div>
-    <p>Stay quiet on success. Tell me on failure.</p>
+    <p>On success it stays quiet. On failure it sends me a message.</p>
   </div>
 </div>
 

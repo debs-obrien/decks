@@ -12,7 +12,7 @@ class: devsum-slide
 </p>
 
 <p class="statement-sub" style="margin-top:24px;max-width:900px;font-size:30px;color:var(--dark-navy);font-weight:700">
-  It doesn't tell you the work happened.
+  It does not prove the pages were opened or the fix landed.
 </p>
 
 </div>
@@ -20,6 +20,6 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, WHAT A GREEN CHECK MEANS
 - Rough timing: 16:00 to 17:00.
-- A green check means the job ran without errors. It doesn't tell you the work happened.
+- A green check means the job ran without errors. It does not prove the pages were opened or the fix landed.
 - Point back to the "What went wrong" slide: failed Sundays and a green job that did nothing.
 -->
