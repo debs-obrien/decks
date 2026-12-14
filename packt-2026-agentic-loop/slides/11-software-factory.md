@@ -12,10 +12,10 @@ class: devsum-slide
     <h3 style="margin:0;font-size:22px">One loop is one worker. It does one job and checks it.</h3>
   </div>
   <div class="task-card" style="padding:12px 16px">
-    <h3 style="margin:0;font-size:22px">A software factory is several loops that pass work to each other.</h3>
+    <h3 style="margin:0;font-size:22px">A software factory is a trigger plus a loop.</h3>
   </div>
   <div class="task-card" style="padding:12px 16px">
-    <h3 style="margin:0;font-size:22px">Lauren Tan and Matt Palmer describe it as a trigger plus a loop.</h3>
+    <h3 style="margin:0;font-size:22px">That is how Lauren Tan and Matt Palmer define it.</h3>
   </div>
 </div>
 
@@ -76,7 +76,7 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, SOFTWARE FACTORY
 - Rough timing: 13:00 to 14:15.
-- One loop is one worker. A software factory is several loops that pass work to each other.
+- A software factory is a trigger plus a loop (Lauren Tan and Matt Palmer). Mine has several of them passing work to each other.
 - Credit Lauren Tan and Matt Palmer (not Matt Pocock).
 - Next slide: my loops on debbie.codes.
 -->
