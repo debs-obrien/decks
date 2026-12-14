@@ -17,7 +17,7 @@ class: devsum-slide
   </div>
   <div class="task-card" style="padding:12px 16px">
     <span class="task-id" style="color:var(--accent)">Fix</span>
-    <h3 style="font-size:22px;margin:4px 0 0">Run untrusted checks without secrets. Merge from main.</h3>
+    <h3 style="font-size:22px;margin:4px 0 0">Run untrusted checks without secrets. Merge using main's code.</h3>
   </div>
   <div class="task-card" style="padding:12px 16px">
     <span class="task-id" style="color:var(--orange)">Also found</span>
@@ -32,8 +32,7 @@ PRESENTER NOTES, SECOND AGENT
 - Rough timing: 16:15 to 17:30.
 - The checks on the PR passed. A second agent still found problems.
 - Found: the check ran code from the PR itself.
-- Fix: run untrusted checks without secrets. Merge from main.
+- Fix: run untrusted checks without secrets. Merge using main's code.
 - Also found: a faked QA status, a file list bug, and a check that could revert good content.
-- Every review round found new blockers. The fixes are in, and the final re-review is still running.
-- Do not say review is finished.
+- Every review round found new problems. The fixes went in and it was merged today.
 -->

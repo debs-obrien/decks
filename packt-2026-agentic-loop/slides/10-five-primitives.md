@@ -17,7 +17,7 @@ class: devsum-slide
   <div class="prim-card" style="border-color:var(--orange)">
     <div class="prim-name">Timers</div>
     <div class="prim-map">→ Trigger</div>
-    <p>Cron. Plus a heartbeat.</p>
+    <p>Cron. Plus a heartbeat (still to add).</p>
   </div>
   <div class="prim-card" style="border-color:var(--purple)">
     <div class="prim-name">Memory</div>

@@ -8,7 +8,7 @@ class: devsum-slide
 <div class="todo-box">
   <div class="todo-badge">Status</div>
   <p class="todo-title">Not live yet</p>
-  <p class="todo-sub">The final review is still running. A new video will be the first change through it.</p>
+  <p class="todo-sub">Merged today. A new video will be the first change through it.</p>
 </div>
 
 </div>
@@ -53,8 +53,7 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, STATUS
 - Rough timing: 17:30 to 18:00.
-- Not live yet. The final review is still running.
+- Merged today. Not live yet. Nothing has published through the loop.
 - A new video will be the first change through it.
-- Nothing has published through the loop yet.
 - Prep links only (not on stage): https://github.com/debs-obrien/debbie.codes/pull/754 and https://github.com/debs-obrien/debbie.codes/pull/751
 -->

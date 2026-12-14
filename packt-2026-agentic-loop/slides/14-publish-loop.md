@@ -6,7 +6,7 @@ class: devsum-slide
 <div class="slide-inner">
 
 <h2 style="font-size:32px;margin-bottom:4px">Example: a publish loop for my site</h2>
-<p class="lede" style="margin-bottom:10px;font-size:20px">Not merged yet. The final review is still running.</p>
+<p class="lede" style="margin-bottom:10px;font-size:20px">Merged today. First live run is next.</p>
 
 <div class="pub-wrap">
   <p class="trust-top">Untrusted: no secrets</p>
@@ -104,8 +104,8 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, PUBLISH LOOP
 - Rough timing: 13:30 to 15:30.
-- Example of a publish loop for my site. Not merged yet. The final review is still running.
-- Nothing has published through the loop yet. Say "is designed to", not that it already does.
+- Example of a publish loop for my site. Merged today. Nothing has published through it yet.
+- Say "is designed to" for the live run, not that it already published.
 - Trust boundary top/bottom: Untrusted above the dashed line over Eligibility and Preview QA. Trusted below over Bot merge and Live check.
 - Untrusted = no secrets. Trusted = main's code.
 - Box 1: New files only.
