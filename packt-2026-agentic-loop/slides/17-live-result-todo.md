@@ -8,14 +8,14 @@ class: devsum-slide
 <div class="todo-box">
   <div class="todo-badge">Next</div>
   <p class="todo-title">First live run is next</p>
-  <p class="todo-sub">Design reviewed. Tests green. A new video goes first.</p>
+  <p class="todo-sub">Reviewed by two agents so far. Final review still running. A new video will be the first change through it.</p>
 </div>
 
 </div>
 
 <style>
 .todo-box {
-  max-width: 860px;
+  max-width: 920px;
   margin: 0 auto;
   padding: 40px 36px;
   border-radius: 18px;
@@ -53,7 +53,9 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, LIVE RESULT / NEXT
 - Rough timing: 21:00 to 22:00.
-- Full line: Design built and reviewed by two agents. Tests green. A new video will be the first change through it.
+- Stage body: Reviewed by two agents so far. Final review still running. A new video will be the first change through it.
+- Do not say tests green, review done, shipped, or published. Nothing has gone through the loop yet.
+- This morning: second agent found two more blockers, fixed, final re-review still running.
 - Prep links only (not on stage): https://github.com/debs-obrien/debbie.codes/pull/754 and https://github.com/debs-obrien/debbie.codes/pull/751
 - If I have a real result by then, drop it in here instead.
 -->

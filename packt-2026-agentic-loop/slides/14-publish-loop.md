@@ -6,7 +6,7 @@ class: devsum-slide
 <div class="slide-inner">
 
 <h2 style="font-size:32px;margin-bottom:4px">A publish loop for debbie.codes</h2>
-<p class="lede" style="margin-bottom:10px;font-size:20px">Built and reviewed today. Not merged yet.</p>
+<p class="lede" style="margin-bottom:10px;font-size:20px">Built today. Not merged yet. Final review still running.</p>
 
 <div class="pub-wrap">
   <div class="pub-row">
@@ -111,16 +111,16 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, PUBLISH LOOP
 - Rough timing: 16:00 to 18:00.
-- Title meaning: the design for a publish loop on debbie.codes. Built and reviewed today. Not merged yet. The first live run is next.
-- It is designed to run the lane below (say "is designed to", not "does").
+- Title meaning: the design for a publish loop on debbie.codes. Built today. Not merged yet. Final review still running. Nothing has published through it.
+- It is designed to run the lane below (say "is designed to", not "does"). Never claim it has shipped or gone live.
 - Trust boundary: Untrusted = PR check, no secrets. Trusted = main's code, App key in a protected environment. Short labels on stage; full wording here.
 - Box 3: Only if QA passed for this exact commit. Merge pinned to that SHA.
-- Box 4: Waits for production to serve the merge (or later).
+- Box 4: Designed to wait for production to serve the merge (or later). Step name is "Live check"; that is the plan, not a result.
 - Fail: After 2 real smoke failures: revert PR plus alert issue, then it waits for my yes. A deploy timeout only alerts.
 - Only new video or podcast files from me. Anything else waits for a human.
 - SHA = a commit fingerprint.
 - Smoke test = a short live check that the key pages still work after deploy.
 - Deploy preview = the Netlify preview for that PR commit before merge.
 - Bot lane = the changes the bot is allowed to handle without me.
-- Worked example: A new video PR adds one video file and a thumbnail. It's eligible. Preview QA checks the YouTube ID is real, images load and accessibility passes. The bot merges that exact commit, then a smoke test runs on the live site.
+- Worked example (future first run): A new video PR adds one video file and a thumbnail. It's eligible. Preview QA checks the YouTube ID is real, images load and accessibility passes. The bot would merge that exact commit, then a smoke test would run on the live site.
 -->
