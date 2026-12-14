@@ -30,6 +30,6 @@ PRESENTER NOTES, ALWAYS-ON
 - Rough timing: 10:15 to 11:15.
 - Always-on means it starts on a trigger or schedule without me.
 - If I start it, I see failures. If it runs alone, it has to tell me when it fails.
-- I already have a failure alert for some scheduled jobs. A heartbeat for runs that never start is still to add.
+- Failure alert for the bug hunt, bug fix and weekly Endform run, added today. A heartbeat for runs that never start is still to add.
 - Source: https://claude.com/resources/articles/building-always-on-agents
 -->

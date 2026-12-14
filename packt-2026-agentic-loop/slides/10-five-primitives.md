@@ -27,7 +27,7 @@ class: devsum-slide
   </div>
   <div class="prim-card" style="border-color:var(--pink)">
     <div class="prim-name">Outbox</div>
-    <p>On success it stays quiet. On failure it sends me a message.</p>
+    <p>On failure it opens an issue.</p>
   </div>
 </div>
 

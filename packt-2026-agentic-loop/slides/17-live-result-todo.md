@@ -10,11 +10,11 @@ class: devsum-slide
 <div class="card-row" style="gap:16px">
   <div class="task-card" style="border-top:3px solid var(--accent)">
     <span class="task-id" style="color:var(--accent)">Proven</span>
-    <h3>The bug hunt ran after I replaced the token.</h3>
+    <h3>The bug hunt ran again today, started by hand, after I replaced the token.</h3>
   </div>
   <div class="task-card" style="border-top:3px solid var(--orange)">
     <span class="task-id" style="color:var(--orange)">Not yet</span>
-    <h3>Nothing has published on its own.</h3>
+    <h3>Nothing has published on its own. The merge step is being fixed.</h3>
   </div>
   <div class="task-card" style="border-top:3px solid var(--blue)">
     <span class="task-id" style="color:var(--blue)">Next</span>
@@ -27,8 +27,8 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, WHERE IT IS NOW
 - Rough timing: 25:40 to 26:20.
-- Proven: the bug hunt ran after I replaced the token.
-- Not yet: nothing has published on its own. Publishing on its own goes live this week. Do not claim it has run end to end.
+- Proven: the bug hunt ran again today, started by hand, after I replaced the token.
+- Not yet: nothing has published on its own. The merge step is being fixed.
 - Next: a new video is the first real run through the publish loop.
-- Prep links only: https://github.com/debs-obrien/debbie.codes/pull/754 and https://github.com/debs-obrien/debbie.codes/pull/751
+- Publishing needs #760 merged, then #751 to run.
 -->

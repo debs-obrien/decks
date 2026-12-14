@@ -26,6 +26,8 @@ class: devsum-slide
       <h3 style="margin:0;font-size:20px">If it fails twice, the bot opens a pull request that undoes the change and waits for my yes.</h3>
     </div>
   </div>
+
+  <p class="footer-note" style="margin-top:14px;text-align:center">Built, not yet run on real content.</p>
 </div>
 
 </div>
@@ -54,5 +56,5 @@ PRESENTER NOTES, ONLY MAIN'S CODE GETS THE KEYS
 - It merges exactly the change I tested (pinned to that commit).
 - Live check: one quick Playwright smoke on the real site after it goes out.
 - If it fails twice: open a revert pull request and wait for my yes. The bot does not merge the revert.
-- Do not claim publishing has run end to end. Goes live this week.
+- Built, not yet run on real content.
 -->

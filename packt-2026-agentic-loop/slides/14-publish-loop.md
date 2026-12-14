@@ -6,7 +6,7 @@ class: devsum-slide
 <div class="slide-inner">
 
 <h2 style="font-size:32px;margin-bottom:6px">How a change gets to my site</h2>
-<p class="lede" style="margin-bottom:12px;font-size:20px">Goes live this week.</p>
+<p class="lede" style="margin-bottom:12px;font-size:20px">Built and merged today. Not live until its first run passes.</p>
 
 <div class="card-stack" style="max-width:980px;margin:0 auto 14px;gap:10px">
   <div class="task-card" style="padding:12px 16px">
@@ -51,7 +51,7 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, HOW A CHANGE GETS TO MY SITE
 - Rough timing: 17:45 to 19:15.
-- Goes live this week. Do not claim publishing has run end to end.
+- Built and merged today. Not live until its first run passes.
 - A pull request is a proposed change. Nothing goes live until it's merged.
 - A preview is a temporary copy of the site with the change.
 - The bot's change is treated like code from a stranger. It can't see any secrets.

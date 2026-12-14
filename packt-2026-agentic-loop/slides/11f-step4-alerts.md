@@ -6,11 +6,10 @@ class: devsum-slide
 <div class="slide-inner step-slide">
 
 <h2 style="font-size:28px;margin-bottom:2px">Step 4: Alerts when jobs fail</h2>
-<p style="font-size:18px;font-weight:700;color:#091a28;margin:0 0 2px;max-width:1040px">Scheduled jobs (bug hunt, bug fix, and a weekly test on the live site) tell me when they fail.</p>
-<p style="font-size:16px;color:#4a6a82;margin:0 0 6px;max-width:1040px">If a job fails quietly, I don't find out.</p>
+<p style="font-size:18px;font-weight:700;color:#091a28;margin:0 0 6px;max-width:1040px;line-height:1.3">Since today, scheduled jobs (bug hunt, bug fix, and a weekly test on the live site) open an alert issue when they fail.</p>
 
 <div class="shot-wrap">
-  <img src="../public/proof/step4-scheduled-agent-bug-fix.png" alt="Agent bug fix scheduled runs green from 4 to 14 December" />
+  <img src="../public/proof/step4-ci-alert-issue-755.png" alt="GitHub ci-alert issue opened by scheduled-failure-alert after an Endform failure" />
 </div>
 
 <p style="text-align:center;font-size:17px;font-weight:700;color:#b45309;margin:8px 0 0">Still to add: an alert when a scheduled job never starts.</p>
@@ -25,13 +24,13 @@ class: devsum-slide
   border-radius: 10px;
   overflow: hidden;
   background: #fff;
-  height: 400px;
+  height: 420px;
 }
 .step-slide .shot-wrap img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: top left;
+  object-position: top center;
   display: block;
 }
 </style>
@@ -39,8 +38,8 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, STEP 4
 - Rough timing: 14:40 to 15:20.
-- What: scheduled jobs tell me when they fail. Visual is the daily Agent bug fix runs, green from 4 to 14 Dec.
+- Since today, scheduled jobs open an alert issue when they fail. Visual is the public ci-alert issue from scheduled-failure-alert.
 - Do not say the scheduled bug hunt is green. Those failed on bad credentials until today. Only today's manual hunt runs passed.
-- Weekly Endform run against the live site. The last failure was fixed with a test, and the next scheduled run is 21 Dec.
-- Still to add: an alert when a scheduled job never starts. Failure alerts exist. Missed-start alerts do not.
+- The last Endform failure was a PDF worker setup problem on Endform's machines, fixed in #752. A run on a PR then passed 243 tests. Next scheduled run 21 Dec.
+- Still to add: an alert when a scheduled job never starts.
 -->

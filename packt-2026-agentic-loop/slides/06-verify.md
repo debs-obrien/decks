@@ -21,7 +21,7 @@ class: devsum-slide
 </div>
 
 <p style="font-size:22px;color:var(--dark-navy);font-weight:700;margin:22px auto 0;max-width:980px;text-align:center">
-  The check is the test. Mine uses Playwright on the preview and on the live site.
+  The check is the test. Mine uses Playwright on the preview, and a weekly run on the live site.
 </p>
 
 </div>
@@ -30,6 +30,6 @@ class: devsum-slide
 PRESENTER NOTES, CHECK
 - Rough timing: 7:00 to 8:30.
 - Finished without errors is not enough. You need proof the task happened.
-- The check is the test. Mine uses Playwright on the preview and on the live site.
-- Preview tests: Playwright on Netlify Preview. Live smoke: publish-smoke after merge.
+- The check is the test. Mine uses Playwright on the preview, and a weekly run on the live site.
+- Live site: weekly Endform run. The publish live check is built but has not run on real content.
 -->

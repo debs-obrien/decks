@@ -11,11 +11,11 @@ class: devsum-slide
 
 <div class="diagram-chain" style="margin-top:28px">
   <div class="diagram-node blue">
-    <div class="label" style="font-size:22px">Every Sunday at 9</div>
+    <div class="label" style="font-size:22px">Every Sunday morning</div>
   </div>
   <div class="diagram-arrow">→</div>
   <div class="diagram-node purple">
-    <div class="label" style="font-size:20px">When I add a label to an issue</div>
+    <div class="label" style="font-size:20px">When I add a label to a pull request</div>
   </div>
   <div class="diagram-arrow">→</div>
   <div class="diagram-node green">
@@ -29,6 +29,6 @@ class: devsum-slide
 PRESENTER NOTES, TRIGGER
 - Rough timing: 5:00 to 6:00.
 - A trigger is what starts the loop.
-- Examples on stage are plain cases. My real bug hunt runs Sundays at 06:00 UTC. My fix job runs daily at 07:00 UTC. Publish starts when someone opens a pull request.
+- Examples on stage: every Sunday morning; when I add a label to a pull request; when someone opens a pull request. My real bug hunt runs Sundays at 06:00 UTC. My fix job runs daily at 07:00 UTC.
 - Pick one trigger per loop.
 -->

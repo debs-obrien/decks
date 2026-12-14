@@ -13,7 +13,7 @@ class: devsum-slide
   <img src="../public/proof/step5-publish-merge-workflow-merge-gate.png" alt="publish-merge.yml merge job gates: eligible, trusted_qa, main checkout only" />
 </div>
 
-<p style="text-align:center;font-size:16px;font-weight:700;color:#b45309;margin:8px 0 0">Still to add: the first real content publish through this path. It goes live this week.</p>
+<p style="text-align:center;font-size:16px;font-weight:700;color:#b45309;margin:8px 0 0">Not run yet: the publish merge step is being fixed, then the first real video goes through it.</p>
 
 </div>
 
@@ -41,5 +41,5 @@ PRESENTER NOTES, STEP 5
 - Rough timing: 15:20 to 16:00.
 - What: publish-check, then publish-merge from main, then publish-smoke. New video or podcast files only.
 - Visual: the merge job gates in publish-merge.yml. eligible, trusted_qa, checkout main only.
-- Do not claim publishing has run end to end. Goes live this week. Nothing has published on its own yet.
+- Not run yet: the publish merge step is being fixed, then the first real video goes through it. Nothing has published on its own yet.
 -->

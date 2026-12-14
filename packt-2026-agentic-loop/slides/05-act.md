@@ -12,7 +12,7 @@ class: devsum-slide
 <div class="card-stack" style="max-width:920px;margin:22px auto 0">
   <div class="task-card" style="border-left:4px solid var(--purple)">
     <span class="task-id" style="color:var(--purple-text)">Example</span>
-    <h3>Open my site and file an issue for any bug it finds.</h3>
+    <h3>Open my site and file an issue for any serious bug it finds.</h3>
   </div>
   <div class="task-card" style="border-left:4px solid var(--blue)">
     <span class="task-id" style="color:var(--blue)">Tip</span>
