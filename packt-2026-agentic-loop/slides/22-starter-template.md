@@ -7,7 +7,6 @@ class: devsum-slide
 
 <h2 style="font-size:36px;margin-bottom:8px">Starter template</h2>
 <p class="lede" style="margin-bottom:10px">Copy this and fill in your own values. Never put secrets in it.</p>
-<p style="font-size:20px;color:var(--text-dim);margin:0 0 12px;text-align:center">Ask me for the template.</p>
 
 <pre class="code-block" style="font-size:18px;line-height:1.55;max-width:980px;margin:0 auto">
 <span class="cm"># loop.yml</span>
