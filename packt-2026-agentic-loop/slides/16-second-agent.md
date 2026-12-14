@@ -5,23 +5,23 @@ class: devsum-slide
 
 <div class="slide-inner center">
 
-<h2 style="margin-bottom:16px">A second agent reviewing the first</h2>
+<h2 style="font-size:34px;margin-bottom:10px;max-width:1000px;margin-left:auto;margin-right:auto;line-height:1.15">
+  Green checks were not enough
+</h2>
+<p class="lede" style="margin-bottom:16px;max-width:960px">Two independent reviewers each found blockers the other missed.</p>
 
-<p class="statement" style="font-size:40px;max-width:1000px;line-height:1.15">
-  Green checks on the PR were not enough.<br>
-  <span class="accent">A second agent reviewing the first one's work was.</span>
-</p>
-
-<div class="card-stack" style="max-width:960px;margin:28px auto 0;text-align:left">
-  <div class="task-card">
+<div class="card-stack" style="max-width:980px;margin:0 auto;text-align:left;gap:10px">
+  <div class="task-card" style="padding:12px 16px">
     <span class="task-id" style="color:var(--red)">Caught</span>
-    <h3 style="font-size:24px">The gate was running the PR's own code</h3>
-    <p>So a PR could rewrite the check and still look green.</p>
+    <h3 style="font-size:22px;margin:4px 0 0">The gate ran the PR's own code</h3>
   </div>
-  <div class="task-card">
-    <span class="task-id" style="color:var(--accent)">Fix shape</span>
-    <h3 style="font-size:24px">Untrusted check. Trusted merge from main's code.</h3>
-    <p>Plus more issues the second agent found that I had missed.</p>
+  <div class="task-card" style="padding:12px 16px">
+    <span class="task-id" style="color:var(--accent)">Fix</span>
+    <h3 style="font-size:22px;margin:4px 0 0">Untrusted check. Trusted merge from main.</h3>
+  </div>
+  <div class="task-card" style="padding:12px 16px">
+    <span class="task-id" style="color:var(--orange)">Also</span>
+    <h3 style="font-size:20px;margin:4px 0 0;line-height:1.3">Faked QA status. Hidden file list. Smoke that could revert healthy content.</h3>
   </div>
 </div>
 
@@ -30,7 +30,8 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, SECOND AGENT
 - Rough timing: 19:00 to 21:00.
-- Independent review found the gate running PR code, plus edits slipping through, a YAML escape, javascript: podcast links, SVG thumbnails, and QA that could pass a broken entry. Pick two for the room.
-- Quote rewritten without a semicolon, same meaning.
+- Full meaning: Green checks were not enough. Two independent agent reviewers each found blockers the other missed.
+- Gate running PR code is the big one. Fix: untrusted check with no secrets, trusted merge from main, pinned to the commit SHA.
+- Third card full wording: A faked "QA passed" status, a file-list bug that hid every file, a smoke check that could revert healthy content.
 - Who checks the checker?
 -->

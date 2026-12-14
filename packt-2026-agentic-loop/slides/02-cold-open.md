@@ -11,19 +11,23 @@ class: devsum-slide
 
   <div class="task-card" style="text-align:left;border-left:4px solid var(--red)">
     <span class="task-id" style="color:var(--red)">Hunt</span>
-    <h3 style="font-size:26px">Red for weeks</h3>
-    <p style="font-size:20px">Bad credentials. The Sunday bug hunt failed every week.</p>
+    <h3 style="font-size:26px">Red for 9 Sundays</h3>
+    <p style="font-size:20px">Bug hunt failed every week.</p>
   </div>
 
   <div class="task-card" style="text-align:left;border-left:4px solid var(--orange)">
     <span class="task-id" style="color:var(--orange)">Fix</span>
     <h3 style="font-size:26px">Green every day</h3>
-    <p style="font-size:20px">Same dead token. No eligible work. Job still ended green.</p>
+    <p style="font-size:20px">Same dead token. Did nothing. Still green.</p>
   </div>
 
 </div>
 
-<p class="statement" style="font-size:48px;margin:36px auto 12px;max-width:1000px">
+<p style="font-size:22px;color:var(--text-dim);margin:22px auto 0;max-width:920px">
+  Token replaced this morning. The hunt ran for real.
+</p>
+
+<p class="statement" style="font-size:44px;margin:24px auto 12px;max-width:1000px">
   Green means it finished.<br>
   <span class="orange">Not that it happened.</span>
 </p>
@@ -33,8 +37,9 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, COLD OPEN
 - Rough timing: 0:50 to 2:30. This is the hook.
-- Personal token had probably expired. Hunt went red for weeks. Daily fix stayed green while doing nothing.
-- Later the hunt also went green after exploring nothing (permission denied). Save that detail for later if time is tight.
-- Line to land: "Red was honest. Green was the lie."
-- No PR or issue numbers on the slide. Notes can mention them if I need them for prep.
+- Hunt: red for 9 Sundays in a row. Bad credentials is the confirmed cause only for the last run. Say "the token had probably expired" for the stretch unless I've seen the old date.
+- Fix job: same dead token. Couldn't even read the issues, said "no eligible work", ended green. Keep "Same dead token" on stage.
+- Payoff on stage: Token replaced this morning. The hunt ran for real. Clock times stay in notes only: replaced at 10:05 Madrid, the 10:11 rerun really hunted.
+- Line to land: "Green means it finished. Not that it happened."
+- No PR or issue numbers on the slide.
 -->

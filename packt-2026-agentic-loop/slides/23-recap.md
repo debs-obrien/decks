@@ -6,12 +6,12 @@ class: devsum-slide
 <div class="slide-inner center">
 
 <h2 style="margin-bottom:8px">Recap</h2>
-<p class="lede" style="margin-bottom:12px">Build the loop. Then make green mean something.</p>
+<p class="lede" style="margin-bottom:12px">Trigger. Act. Check. Decide. Repeat.</p>
 
 <div class="loop-ring" aria-hidden="true">
   <div class="loop-node n1"><span class="num">1</span><span class="lab">Trigger</span></div>
   <div class="loop-node n2"><span class="num">2</span><span class="lab">Act</span></div>
-  <div class="loop-node n3"><span class="num">3</span><span class="lab">Verify</span></div>
+  <div class="loop-node n3"><span class="num">3</span><span class="lab">Check</span></div>
   <div class="loop-node n4"><span class="num">4</span><span class="lab">Decide</span></div>
   <div class="loop-node n5"><span class="num">5</span><span class="lab">Repeat</span></div>
   <div class="loop-center">Loop</div>
@@ -107,7 +107,7 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, RECAP
-- Rough timing: 28:00 to 28:45.
+- Rough timing: 28:00 to 28:30.
 - Circle once more. Land the one-liner.
-- Always-on = this loop without you there, with inbox, timers, memory, permissions, outbox.
+- Always-on = this loop without me there, with inbox, timers, memory, permissions, outbox.
 -->

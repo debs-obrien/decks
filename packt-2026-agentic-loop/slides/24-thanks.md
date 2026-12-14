@@ -8,7 +8,7 @@ class: devsum-slide
 <p style="font-size:28px;color:var(--text-dim);margin:0 0 12px">Thanks</p>
 <h1 class="gradient-text" style="font-size:64px;margin:0 0 18px;letter-spacing:-1.5px">debbie.codes</h1>
 <p style="font-size:26px;color:var(--text-dim);max-width:760px;margin:0 auto 28px">
-  Build a small loop. Make green mean something.
+  Build a small loop. Check it worked.
 </p>
 
 <div class="about-links" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
@@ -22,6 +22,7 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, THANKS
 - Rough timing: 28:45 to 30:00.
-- No PR dumps. No link walls. Point people to debbie.codes.
-- Offer Q and A. If asked about employers or interviews, redirect to the teaching content.
+- Soft close stays plain. The hard repeated line already landed on cold open and recap.
+- No PR dumps. No link walls.
+- Offer Q and A.
 -->

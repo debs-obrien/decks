@@ -5,13 +5,13 @@ class: devsum-slide
 
 <div class="slide-inner center">
 
-<h2 style="margin-bottom:8px">What is an agentic loop?</h2>
-<p class="lede" style="margin-bottom:18px">Tools in a loop to reach a goal. Then check if the goal actually happened.</p>
+<h2 style="margin-bottom:8px">What is a loop?</h2>
+<p class="lede" style="margin-bottom:18px">Do a job. Check it worked. Decide what next. Do it again.</p>
 
 <div class="loop-ring" aria-hidden="true">
   <div class="loop-node n1"><span class="num">1</span><span class="lab">Trigger</span></div>
   <div class="loop-node n2"><span class="num">2</span><span class="lab">Act</span></div>
-  <div class="loop-node n3"><span class="num">3</span><span class="lab">Verify</span></div>
+  <div class="loop-node n3"><span class="num">3</span><span class="lab">Check</span></div>
   <div class="loop-node n4"><span class="num">4</span><span class="lab">Decide</span></div>
   <div class="loop-node n5"><span class="num">5</span><span class="lab">Repeat</span></div>
   <div class="loop-center">Loop</div>
@@ -104,6 +104,9 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, WHAT IS A LOOP
 - Rough timing: 2:30 to 4:00.
-- Simon Willison: an LLM agent runs tools in a loop to achieve a goal. Keep that light. Teaching, not a citation dump.
+- Plain version: do a job, check it worked, decide what next, do it again.
+- Simon Willison: an LLM agent runs tools in a loop to achieve a goal. Keep that light.
 - Five steps. One idea each. Walk the circle clockwise.
+- I say "check" on stage, not "verify". Same idea.
+- Canary (when it comes up later) = a planted bug that proves the hunter can hunt.
 -->

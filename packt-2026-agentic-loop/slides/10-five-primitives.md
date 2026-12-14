@@ -5,34 +5,34 @@ class: devsum-slide
 
 <div class="slide-inner">
 
-<h2 style="font-size:40px;margin-bottom:6px">Five primitives on the loop</h2>
-<p class="lede" style="margin-bottom:16px">Anthropic's always-on building blocks, mapped to trigger → act → verify → decide.</p>
+<h2 style="font-size:38px;margin-bottom:6px">Five building blocks</h2>
+<p class="lede" style="margin-bottom:14px">From Anthropic's always-on write-up. Mapped onto the loop.</p>
 
 <div class="prim-grid">
   <div class="prim-card" style="border-color:var(--blue)">
     <div class="prim-name">Event inbox</div>
     <div class="prim-map">→ Trigger</div>
-    <p>PRs and labels start the check. Safe to repeat.</p>
+    <p>PRs and labels start it.</p>
   </div>
   <div class="prim-card" style="border-color:var(--orange)">
     <div class="prim-name">Timers</div>
     <div class="prim-map">→ Trigger</div>
-    <p>Cron starts the hunt. Heartbeat if a run never starts.</p>
+    <p>Cron. Plus a heartbeat.</p>
   </div>
   <div class="prim-card" style="border-color:var(--purple)">
     <div class="prim-name">Memory</div>
     <div class="prim-map">→ Act</div>
-    <p>Pointers to runs and docs. Links, not secret copies.</p>
+    <p>Links, not secret copies.</p>
   </div>
   <div class="prim-card" style="border-color:var(--accent)">
     <div class="prim-name">Permissions</div>
-    <div class="prim-map">→ Act / Decide</div>
-    <p>Short-lived tokens. Least privilege. Deferred yes for risk.</p>
+    <div class="prim-map">→ Act</div>
+    <p>Short-lived tokens.</p>
   </div>
   <div class="prim-card" style="border-color:var(--pink)">
     <div class="prim-name">Outbox</div>
     <div class="prim-map">→ Decide</div>
-    <p>Stay quiet on success. Alert on failure or silence.</p>
+    <p>Quiet on success.</p>
   </div>
 </div>
 
@@ -50,7 +50,7 @@ class: devsum-slide
   border: 2px solid var(--code-border);
   border-radius: 14px;
   padding: 16px 12px;
-  min-height: 210px;
+  min-height: 180px;
 }
 .prim-name {
   font-size: 22px;
@@ -75,9 +75,12 @@ class: devsum-slide
 </style>
 
 <!--
-PRESENTER NOTES, FIVE PRIMITIVES
+PRESENTER NOTES, FIVE BUILDING BLOCKS
 - Rough timing: 10:15 to 12:00.
-- Walk left to right. Keep each primitive to one sentence.
-- Outbox tip: start quiet. Only ping me when something fails twice or goes missing.
-- Permissions: bots never hold the long-lived key. Mint short-lived tokens.
+- Source: Anthropic, "Building always-on agents". Names checked: event inbox, timers, memory, permissions, outbox.
+- Say "building blocks" on stage, not "primitives".
+- Walk left to right. One sentence each.
+- Outbox: start quiet. Only ping me when something fails twice or goes missing.
+- Permissions: short-lived tokens. Do not claim the whole loop is PAT-free. Copilot steps still use a PAT.
+- Heartbeat = a check that scheduled runs actually started.
 -->

@@ -13,9 +13,9 @@ class: devsum-slide
 <h1>Debbie O&rsquo;Brien</h1>
 <p class="about-role">Developer Educator · debbie.codes</p>
 <ul class="feature-list about-list">
-<li><span class="icon">🧪</span><span>I teach <span class="bold">testing, agents, and real workflows</span></span></li>
-<li><span class="icon">🔁</span><span>I build loops on my own site so I can show the honest version</span></li>
-<li><span class="icon">🎤</span><span>Today: how an agentic loop works, and how you can build one</span></li>
+<li><span class="icon">🧪</span><span>I teach testing and agents</span></li>
+<li><span class="icon">🔁</span><span>I build this stuff on my own site</span></li>
+<li><span class="icon">🎤</span><span>Today: how a loop works, and how you can build one</span></li>
 </ul>
 <div class="about-links">
 <span class="thank-link">debbie.codes</span>
@@ -79,6 +79,6 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, ABOUT
 - Keep this short, about 30 seconds. Rough timing: 0:20 to 0:50.
-- Independent developer educator. debbie.codes. No employer names.
+- Developer educator. debbie.codes. No employer names.
 - One line on who I am, then into the story.
 -->

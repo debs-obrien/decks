@@ -29,13 +29,10 @@ aspectRatio: "16/9"
 
 <div class="slide-inner center title-glow">
 
-<div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:8px">
   <div class="title-badge">Packt Keynote · Airmeet · 14 Dec 2026</div>
-  <div class="broken-icon" style="margin:14px 0 8px">
-    <span>⚡</span><span class="arr">→</span><span>🤖</span><span class="arr">→</span><span>✅</span><span class="arr">→</span><span>🔁</span>
-  </div>
-  <h1 class="gradient-text" style="font-size:60px;margin:0 0 14px;letter-spacing:-1.5px">Build Your Own<br>Agentic Loop</h1>
-  <p style="font-size:26px;color:var(--text-dim);margin:0 auto;max-width:820px">Trigger. Act. Verify. Decide. Repeat.</p>
+  <h1 class="gradient-text" style="font-size:64px;margin:18px 0 14px;letter-spacing:-1.5px">Build Your Own<br>Agentic Loop</h1>
+  <p style="font-size:28px;color:var(--text-dim);margin:0 auto;max-width:820px">Trigger. Act. Check. Decide. Repeat.</p>
 </div>
 
 </div>
@@ -46,6 +43,7 @@ PRESENTER NOTES, COVER
 - Rough timing: 0:00 to 0:20.
 - Do not open with thanks. Cold open is next after About.
 - Organised by Aaron Lazar. 30 minutes. Teaching talk, not a product pitch.
+- Emoji strip removed on purpose. Keep the stage calm.
 -->
 
 ---
@@ -133,11 +131,19 @@ src: ./slides/21-checklist.md
 ---
 
 ---
+src: ./slides/21b-checklist-safety.md
+---
+
+---
 src: ./slides/22-starter-template.md
 ---
 
 ---
 src: ./slides/23-recap.md
+---
+
+---
+src: ./slides/23b-further-reading.md
 ---
 
 ---
