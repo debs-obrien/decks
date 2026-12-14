@@ -32,7 +32,7 @@ PRESENTER NOTES, BUILD 3
 - 7 Human gate. Allowlist added files only.
 - 8 Never run PR code where secrets live.
 - 9 Merge pinned to the tested commit SHA.
-- 10 Required check. Secrets on main only.
+- 10 Required check. Secrets only for main's workflows.
 - 11 Second agent reviews the first
 - Branch ruleset + required check. Secrets in an environment limited to main.
 - Second agent is not optional once the first agent can change the checks.

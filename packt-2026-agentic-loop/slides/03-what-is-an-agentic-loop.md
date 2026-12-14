@@ -87,12 +87,13 @@ class: devsum-slide
 .loop-node.n5 .num { color: var(--pink); }
 .loop-arrow {
   position: absolute;
-  color: var(--accent2);
-  font-size: 36px;
+  color: var(--brand);
+  font-size: 64px;
   font-weight: 900;
   z-index: 3;
   line-height: 1;
-  text-shadow: 0 0 8px rgba(0,0,0,.8);
+  -webkit-text-stroke: 1.5px var(--brand);
+  text-shadow: none;
 }
 .loop-arrow.a12 { right: 70px; top: 82px; transform: rotate(55deg); }
 .loop-arrow.a23 { right: 40px; bottom: 145px; transform: rotate(125deg); }

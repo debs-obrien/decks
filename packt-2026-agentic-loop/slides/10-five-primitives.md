@@ -3,10 +3,10 @@ layout: default
 class: devsum-slide
 ---
 
-<div class="slide-inner">
+<div class="slide-inner prim-slide">
 
 <h2 style="font-size:38px;margin-bottom:6px">Five building blocks</h2>
-<p class="lede" style="margin-bottom:14px">From Anthropic's always-on write-up. Mapped onto the loop.</p>
+<p class="lede" style="margin-bottom:18px">From Anthropic's always-on write-up. Mapped onto the loop.</p>
 
 <div class="prim-grid">
   <div class="prim-card" style="border-color:var(--blue)">
@@ -39,11 +39,19 @@ class: devsum-slide
 </div>
 
 <style>
+.slidev-layout.devsum-slide .slide-inner.prim-slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 640px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
 .prim-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 12px;
-  margin-top: 8px;
+  margin-top: 0;
 }
 .prim-card {
   background: var(--surface);
