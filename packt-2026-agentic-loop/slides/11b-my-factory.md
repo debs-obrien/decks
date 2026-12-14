@@ -26,7 +26,7 @@ class: devsum-slide
   </div>
   <div class="task-card" style="border-top:3px solid var(--accent)">
     <span class="task-id" style="color:var(--accent)">Publish</span>
-    <h3>Merges new videos and podcasts, then checks the live site. Not run yet.</h3>
+    <h3>Merges new videos and podcasts, then checks the live site.</h3>
   </div>
 </div>
 
