@@ -5,111 +5,57 @@ class: devsum-slide
 
 <div class="slide-inner">
 
-<h2 style="font-size:32px;margin-bottom:4px">Example: a publish loop for my site</h2>
-<p class="lede" style="margin-bottom:10px;font-size:20px">Merged today. First live run is next.</p>
+<h2 style="font-size:32px;margin-bottom:6px">How a change gets to my site</h2>
+<p class="lede" style="margin-bottom:12px;font-size:20px">Goes live this week.</p>
+
+<div class="card-stack" style="max-width:980px;margin:0 auto 14px;gap:10px">
+  <div class="task-card" style="padding:12px 16px">
+    <h3 style="margin:0;font-size:20px">A pull request is a proposed change. Nothing goes live until it's merged.</h3>
+  </div>
+  <div class="task-card" style="padding:12px 16px">
+    <h3 style="margin:0;font-size:20px">A preview is a temporary copy of the site with the change, so I can test it first.</h3>
+  </div>
+  <div class="task-card" style="padding:12px 16px">
+    <h3 style="margin:0;font-size:20px">The bot's change is treated like code from a stranger. It can't see any secrets.</h3>
+  </div>
+</div>
 
 <div class="pub-wrap">
-  <p class="trust-top">Untrusted: no secrets</p>
+  <p class="trust-top">No secrets here</p>
   <div class="pub-row">
-    <div class="pub-step" style="border-color:var(--blue)"><span>1</span><b>Eligibility</b><small>New files only</small></div>
+    <div class="pub-step" style="border-color:var(--blue)"><span>1</span><b>Is this change allowed?</b><small>New files only</small></div>
     <div class="pub-arrow">→</div>
     <div class="pub-step" style="border-color:var(--purple)"><span>2</span><b>Preview QA</b></div>
-  </div>
-
-  <div class="trust-band">
-    <div class="trust-dash"></div>
-  </div>
-
-  <p class="trust-bottom">Trusted: main's code</p>
-  <div class="pub-row">
-    <div class="pub-step" style="border-color:var(--accent)"><span>3</span><b>Bot merge</b><small>Pinned to that commit</small></div>
-    <div class="pub-arrow">→</div>
-    <div class="pub-step" style="border-color:var(--orange)"><span>4</span><b>Live check</b><small>After production serves it</small></div>
-  </div>
-
-  <div class="task-card pub-fail" style="margin-top:12px;border-left:4px solid var(--red);padding:12px 16px">
-    <span class="task-id" style="color:var(--red)">On fail ×2</span>
-    <h3 style="font-size:20px;margin:4px 0 0">Revert PR, alert me, wait for my yes</h3>
   </div>
 </div>
 
 </div>
 
 <style>
-.pub-wrap {
-  max-width: 1040px;
-  margin: 0 auto;
-}
-.pub-row {
-  display: flex;
-  align-items: stretch;
-  gap: 10px;
-}
+.pub-wrap { max-width: 1040px; margin: 0 auto; }
+.pub-row { display: flex; align-items: stretch; gap: 10px; }
 .pub-step {
-  flex: 1;
-  min-width: 0;
-  background: var(--surface);
-  border: 2px solid var(--code-border);
-  border-radius: 12px;
-  padding: 14px 16px;
-  text-align: left;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  min-height: 96px;
-  justify-content: center;
+  flex: 1; min-width: 0; background: var(--surface);
+  border: 2px solid var(--code-border); border-radius: 12px;
+  padding: 14px 16px; text-align: left; display: flex; flex-direction: column;
+  gap: 4px; min-height: 88px; justify-content: center;
+  box-shadow: 0 2px 4px -1px rgba(9, 26, 40, 0.06);
 }
-.pub-step span {
-  font-size: 16px;
-  font-weight: 800;
-  letter-spacing: 1px;
-  color: var(--accent);
-}
-.pub-step b {
-  font-size: 24px;
-  line-height: 1.1;
-  color: var(--text);
-}
-.pub-step small {
-  font-size: 18px;
-  line-height: 1.3;
-  color: var(--text-dim);
-}
-.pub-arrow {
-  display: flex;
-  align-items: center;
-  color: var(--accent);
-  font-size: 26px;
-  font-weight: 900;
-}
-.trust-band {
-  margin: 8px 0 6px;
-  padding: 0;
-}
-.trust-dash {
-  border-top: 2px dashed rgba(180, 83, 9, 0.75);
-}
-.trust-top,
-.trust-bottom {
-  margin: 0 0 6px;
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.25;
-  text-align: center;
-}
-.trust-top { color: var(--orange); }
-.trust-bottom { color: var(--accent); margin: 0 0 8px; }
+.pub-step span { font-size: 16px; font-weight: 800; letter-spacing: 1px; color: var(--brand); }
+.pub-step b { font-size: 22px; line-height: 1.15; color: var(--dark-navy); }
+.pub-step small { font-size: 17px; line-height: 1.3; color: var(--text-dim); }
+.pub-arrow { display: flex; align-items: center; color: var(--brand); font-size: 26px; font-weight: 900; }
+.trust-top { margin: 0 0 8px; font-size: 16px; font-weight: 700; text-align: center; color: var(--orange); }
 </style>
 
 <!--
-PRESENTER NOTES, PUBLISH LOOP
-- Rough timing: 13:30 to 15:30.
-- Example of a publish loop for my site. Merged today. Nothing has published through it yet.
-- Say "is designed to" for the live run, not that it already published.
-- Trust boundary top/bottom: Untrusted above the dashed line over Eligibility and Preview QA. Trusted below over Bot merge and Live check.
-- Untrusted = no secrets. Trusted = main's code.
-- Box 1: New files only.
-- Box 3: Merge pinned to that commit.
-- Box 4: Live check after production serves it. That is the plan, not a result.
-- On fail twice: revert PR, alert me, wait for my yes.
+PRESENTER NOTES, HOW A CHANGE GETS TO MY SITE
+- Rough timing: 17:45 to 19:15.
+- Goes live this week. Do not claim publishing has run end to end.
+- A pull request is a proposed change. Nothing goes live until it's merged.
+- A preview is a temporary copy of the site with the change.
+- The bot's change is treated like code from a stranger. It can't see any secrets.
+- Step 1: Is this change allowed? New video or podcast files only.
+- Step 2: Preview QA on that change.
+- Next slide: what happens only with main's code.
 -->

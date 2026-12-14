@@ -5,21 +5,21 @@ class: devsum-slide
 
 <div class="slide-inner center">
 
-<p class="statement" style="font-size:40px;max-width:1000px">
-  A green check means the job finished. It doesn't mean it did the work.
+<h2 style="margin-bottom:18px">What a green check means</h2>
+
+<p class="statement" style="font-size:38px;max-width:980px">
+  A green check means the job ran without errors.
 </p>
 
-<p class="statement-sub" style="margin-top:28px;max-width:900px">
-  My weekly bug hunt failed 9 Sundays in a row on bad credentials, and a daily job stayed green while doing nothing.
+<p class="statement-sub" style="margin-top:24px;max-width:900px;font-size:30px;color:var(--dark-navy);font-weight:700">
+  It doesn't tell you the work happened.
 </p>
 
 </div>
 
 <!--
-PRESENTER NOTES, WHY THE CHECK MATTERS
-- Rough timing: 11:15 to 12:15.
-- A green check means the job finished. It doesn't mean it did the work.
-- Bug hunt failed 9 Sundays in a row. Bad credentials confirmed on the last run; the token had probably expired.
-- A daily job stayed green while doing nothing.
-- No clock times on stage.
+PRESENTER NOTES, WHAT A GREEN CHECK MEANS
+- Rough timing: 16:00 to 17:00.
+- A green check means the job ran without errors. It doesn't tell you the work happened.
+- Point back to the "What went wrong" slide: failed Sundays and a green job that did nothing.
 -->

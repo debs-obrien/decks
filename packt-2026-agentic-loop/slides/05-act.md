@@ -24,6 +24,7 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, ACT
-- Rough timing: 3:30 to 4:30.
+- Rough timing: 6:00 to 7:00.
 - One task per loop. If the task is unclear, you can't check it.
+- My hunt opens the live site and files issues. My fix picks one issue and opens a pull request.
 -->

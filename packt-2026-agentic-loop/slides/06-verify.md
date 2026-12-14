@@ -9,7 +9,7 @@ class: devsum-slide
 <h2 style="margin-top:10px">Check it worked</h2>
 <p class="lede">How you know the task really happened.</p>
 
-<div class="card-row" style="margin-top:20px">
+<div class="card-row" style="margin-top:16px">
   <div class="task-card" style="border-top:3px solid var(--red)">
     <span class="task-id" style="color:var(--red)">Not enough</span>
     <h3>The job finished without errors.</h3>
@@ -20,11 +20,16 @@ class: devsum-slide
   </div>
 </div>
 
+<p style="font-size:22px;color:var(--dark-navy);font-weight:700;margin:22px auto 0;max-width:980px;text-align:center">
+  The check is the test. Mine uses Playwright on the preview and on the live site.
+</p>
+
 </div>
 
 <!--
 PRESENTER NOTES, CHECK
-- Rough timing: 4:30 to 6:00.
+- Rough timing: 7:00 to 8:30.
 - Finished without errors is not enough. You need proof the task happened.
-- Examples of proof: pages visited, a test on the live site.
+- The check is the test. Mine uses Playwright on the preview and on the live site.
+- Preview tests: Playwright on Netlify Preview. Live smoke: publish-smoke after merge.
 -->

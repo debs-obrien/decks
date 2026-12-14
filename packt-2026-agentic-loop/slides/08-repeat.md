@@ -25,7 +25,7 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, REPEAT
-- Rough timing: 7:00 to 7:45.
+- Rough timing: 9:30 to 10:15.
 - Same loop runs again on the next trigger.
-- Next slides: always-on agents and the building blocks around the loop.
+- Next: agents that run without me starting them.
 -->

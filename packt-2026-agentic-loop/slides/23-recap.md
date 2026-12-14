@@ -6,7 +6,7 @@ class: devsum-slide
 <div class="slide-inner center">
 
 <h2 style="margin-bottom:8px">Recap</h2>
-<p class="lede" style="margin-bottom:12px">Trigger, act, check, decide, repeat.</p>
+<p class="lede" style="margin-bottom:10px">Trigger, act, check, decide, repeat.</p>
 
 <div class="loop-ring" aria-hidden="true">
   <div class="loop-node n1"><span class="num">1</span><span class="lab">Trigger</span></div>
@@ -22,7 +22,7 @@ class: devsum-slide
   <div class="loop-arrow a51">→</div>
 </div>
 
-<p style="font-size:28px;font-weight:800;margin-top:10px;max-width:900px;margin-left:auto;margin-right:auto;color:var(--dark-navy)">
+<p style="font-size:26px;font-weight:800;margin-top:8px;max-width:900px;margin-left:auto;margin-right:auto;color:var(--dark-navy)">
   Check that it worked, not just that it finished.
 </p>
 
@@ -31,8 +31,8 @@ class: devsum-slide
 <style>
 .loop-ring {
   position: relative;
-  width: 480px;
-  height: 480px;
+  width: 460px;
+  height: 440px;
   margin: 0 auto;
 }
 .loop-center {
@@ -40,26 +40,26 @@ class: devsum-slide
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
-  width: 110px;
-  height: 110px;
+  width: 100px;
+  height: 100px;
   border-radius: 50%;
   background: rgba(15, 122, 58, 0.1);
   border: 2px solid rgba(15, 122, 58, 0.4);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 26px;
+  font-size: 24px;
   font-weight: 850;
   color: var(--accent);
   z-index: 2;
 }
 .loop-node {
   position: absolute;
-  width: 140px;
-  height: 82px;
+  width: 130px;
+  height: 74px;
   background: var(--surface);
   border: 2px solid var(--code-border);
-  border-radius: 14px;
+  border-radius: 12px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -69,23 +69,22 @@ class: devsum-slide
   box-shadow: 0 2px 4px -1px rgba(9, 26, 40, 0.06);
 }
 .loop-node .num {
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 800;
   letter-spacing: 1px;
-  color: var(--accent);
   text-transform: uppercase;
 }
 .loop-node .lab {
-  font-size: 24px;
+  font-size: 22px;
   font-weight: 850;
   line-height: 1;
   color: var(--dark-navy);
 }
-.loop-node.n1 { left: 170px; top: 12px; border-color: var(--blue); }
-.loop-node.n2 { right: 6px; top: 140px; border-color: var(--purple); }
-.loop-node.n3 { right: 48px; bottom: 42px; border-color: var(--accent); }
-.loop-node.n4 { left: 48px; bottom: 42px; border-color: var(--orange); }
-.loop-node.n5 { left: 6px; top: 140px; border-color: var(--pink); }
+.loop-node.n1 { left: 165px; top: 8px; border-color: var(--blue); }
+.loop-node.n2 { right: 6px; top: 120px; border-color: var(--purple); }
+.loop-node.n3 { right: 42px; bottom: 36px; border-color: var(--accent); }
+.loop-node.n4 { left: 42px; bottom: 36px; border-color: var(--orange); }
+.loop-node.n5 { left: 6px; top: 120px; border-color: var(--pink); }
 .loop-node.n1 .num { color: var(--blue); }
 .loop-node.n2 .num { color: var(--purple-text); }
 .loop-node.n3 .num { color: var(--accent); }
@@ -94,23 +93,22 @@ class: devsum-slide
 .loop-arrow {
   position: absolute;
   color: var(--brand);
-  font-size: 60px;
+  font-size: 56px;
   font-weight: 900;
   z-index: 3;
   line-height: 1;
   -webkit-text-stroke: 1.5px var(--brand);
-  text-shadow: none;
 }
-.loop-arrow.a12 { right: 62px; top: 72px; transform: rotate(55deg); }
-.loop-arrow.a23 { right: 34px; bottom: 132px; transform: rotate(125deg); }
-.loop-arrow.a34 { left: 214px; bottom: 18px; transform: rotate(180deg); }
-.loop-arrow.a45 { left: 34px; bottom: 132px; transform: rotate(235deg); }
-.loop-arrow.a51 { left: 62px; top: 72px; transform: rotate(305deg); }
+.loop-arrow.a12 { right: 54px; top: 60px; transform: rotate(55deg); }
+.loop-arrow.a23 { right: 28px; bottom: 118px; transform: rotate(125deg); }
+.loop-arrow.a34 { left: 200px; bottom: 14px; transform: rotate(180deg); }
+.loop-arrow.a45 { left: 28px; bottom: 118px; transform: rotate(235deg); }
+.loop-arrow.a51 { left: 54px; top: 60px; transform: rotate(305deg); }
 </style>
 
 <!--
 PRESENTER NOTES, RECAP
-- Rough timing: 22:15 to 22:45.
+- Rough timing: 27:20 to 28:10.
 - Trigger, act, check, decide, repeat.
 - Check that it worked, not just that it finished.
 -->

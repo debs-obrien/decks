@@ -5,36 +5,35 @@ class: devsum-slide
 
 <div class="slide-inner prim-slide">
 
-<h2 style="font-size:38px;margin-bottom:6px">Five building blocks</h2>
-<p class="lede" style="margin-bottom:18px">From Anthropic's article on always-on agents.</p>
+<h2 style="font-size:36px;margin-bottom:6px">Five building blocks</h2>
+<p class="lede" style="margin-bottom:12px">From Anthropic's article on always-on agents.</p>
 
 <div class="prim-grid">
   <div class="prim-card" style="border-color:var(--blue)">
     <div class="prim-name">Event inbox</div>
-    <div class="prim-map">→ Trigger</div>
-    <p>PRs and labels start it.</p>
+    <p>Pull requests and labels start the loop.</p>
   </div>
   <div class="prim-card" style="border-color:var(--orange)">
     <div class="prim-name">Timers</div>
-    <div class="prim-map">→ Trigger</div>
-    <p>Cron. Plus a heartbeat (still to add).</p>
+    <p>Cron runs on a schedule. Heartbeat still to add.</p>
   </div>
   <div class="prim-card" style="border-color:var(--purple)">
     <div class="prim-name">Memory</div>
-    <div class="prim-map">→ Act</div>
-    <p>Links, not secret copies.</p>
+    <p>Keep links to work, not secret copies.</p>
   </div>
   <div class="prim-card" style="border-color:var(--accent)">
     <div class="prim-name">Permissions</div>
-    <div class="prim-map">→ Act</div>
-    <p>Short-lived tokens.</p>
+    <p>Give the bot a short-lived token.</p>
   </div>
   <div class="prim-card" style="border-color:var(--pink)">
     <div class="prim-name">Outbox</div>
-    <div class="prim-map">→ Decide</div>
-    <p>Quiet on success.</p>
+    <p>Stay quiet on success. Tell me on failure.</p>
   </div>
 </div>
+
+<p style="font-size:18px;color:var(--text-dim);margin:16px auto 0;max-width:1040px;line-height:1.4">
+  Cron = a timer that runs on a schedule. Heartbeat = a regular "I'm still running" signal (still to add). Token = a password for a script.
+</p>
 
 </div>
 
@@ -56,23 +55,17 @@ class: devsum-slide
 .prim-card {
   background: var(--surface);
   border: 2px solid var(--code-border);
-  border-radius: 14px;
+  border-radius: 12px;
   padding: 16px 12px;
-  min-height: 180px;
+  min-height: 150px;
+  box-shadow: 0 2px 4px -1px rgba(9, 26, 40, 0.06);
 }
 .prim-name {
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 850;
   line-height: 1.15;
-  color: var(--text);
-  margin-bottom: 6px;
-}
-.prim-map {
-  font-size: 16px;
-  font-weight: 700;
-  color: var(--accent);
+  color: var(--dark-navy);
   margin-bottom: 10px;
-  letter-spacing: 0.2px;
 }
 .prim-card p {
   font-size: 17px;
@@ -84,9 +77,9 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, FIVE BUILDING BLOCKS
-- Rough timing: 9:00 to 10:30.
-- Source: Anthropic, "Building always-on agents": https://claude.com/resources/articles/building-always-on-agents
-- Cards: event inbox, timers, memory, permissions, outbox.
-- Say "building blocks" on stage.
-- Permissions: short-lived tokens. Do not claim the whole loop is PAT-free. Copilot steps still use a PAT.
+- Rough timing: 11:15 to 13:00.
+- Source: https://claude.com/resources/articles/building-always-on-agents
+- Walk each block once.
+- Cron = a timer that runs on a schedule. Heartbeat = a regular "I'm still running" signal (still to add). Token = a password for a script.
+- Do not claim the whole loop is PAT-free. Copilot steps still use a PAT.
 -->

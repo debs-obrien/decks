@@ -5,8 +5,11 @@ class: devsum-slide
 
 <div class="slide-inner center">
 
-<h2 style="margin-bottom:12px">Further reading</h2>
-<p class="lede" style="margin-bottom:28px">Read these before you give a loop any secrets.</p>
+<h2 style="margin-bottom:10px">Further reading</h2>
+<p class="lede" style="margin-bottom:12px">Read these before you give a loop any secrets.</p>
+<p style="font-size:20px;color:var(--text-dim);margin:0 auto 22px;max-width:900px">
+  Pwn requests are attacks where a pull request tricks your automation into leaking secrets.
+</p>
 
 <div class="card-stack" style="max-width:920px;margin:0 auto;text-align:left;gap:16px">
   <div class="task-card" style="border-left:4px solid var(--orange)">
@@ -25,8 +28,8 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, FURTHER READING
-- Rough timing: 22:45 to 23:10.
-- Read these before you give a loop any secrets.
+- Rough timing: 29:20 to 30:10.
+- Pwn requests are attacks where a pull request tricks your automation into leaking secrets.
 - https://securitylab.github.com/resources/github-actions-preventing-pwn-requests/
 - https://docs.github.com/en/actions/reference/security/secure-use
 -->

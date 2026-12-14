@@ -45,13 +45,17 @@ aspectRatio: "16/9"
 
 <!--
 PRESENTER NOTES, COVER
-- Rough timing: 0:00 to 0:20.
-- Title and subtitle only. Then About.
-- Packt keynote on Airmeet. Organised by Aaron Lazar. 30 minutes.
+- Rough timing: 0:00 to 0:30.
+- Title and subtitle. Then About.
+- Packt keynote on Airmeet. Organised by Aaron Lazar. About 30 minutes.
 -->
 
 ---
 src: ./slides/01-about.md
+---
+
+---
+src: ./slides/02-what-went-wrong.md
 ---
 
 ---
@@ -91,6 +95,38 @@ src: ./slides/11-software-factory.md
 ---
 
 ---
+src: ./slides/11b-my-factory.md
+---
+
+---
+src: ./slides/11c-step1-preview.md
+---
+
+---
+src: ./slides/11d-step2-fix-test.md
+---
+
+---
+src: ./slides/11e-step3-qa-rules.md
+---
+
+---
+src: ./slides/11f-step4-alerts.md
+---
+
+---
+src: ./slides/11g-step5-autopublish.md
+---
+
+---
+src: ./slides/11h-step6-human.md
+---
+
+---
+src: ./slides/11i-six-steps-recap.md
+---
+
+---
 src: ./slides/12-why-verification.md
 ---
 
@@ -103,6 +139,10 @@ src: ./slides/14-publish-loop.md
 ---
 
 ---
+src: ./slides/14b-publish-trusted.md
+---
+
+---
 src: ./slides/15-identity-and-alerts.md
 ---
 
@@ -112,26 +152,6 @@ src: ./slides/16-second-agent.md
 
 ---
 src: ./slides/17-live-result-todo.md
----
-
----
-src: ./slides/18-build-trigger-action.md
----
-
----
-src: ./slides/19-build-verify-decide.md
----
-
----
-src: ./slides/20-build-safety.md
----
-
----
-src: ./slides/21-checklist.md
----
-
----
-src: ./slides/21b-checklist-safety.md
 ---
 
 ---

@@ -76,7 +76,7 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, ABOUT
-- Rough timing: 0:20 to 0:50.
+- Rough timing: 0:40 to 0:50.
 - Developer Educator. I teach testing and AI agents. I use agents on debbie.codes.
-- No employer names.
+- No employer names. Then what went wrong.
 -->

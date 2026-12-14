@@ -30,7 +30,7 @@ class: devsum-slide
 
 <!--
 PRESENTER NOTES, DECIDE
-- Rough timing: 6:00 to 7:00.
+- Rough timing: 8:30 to 9:30.
 - After the check: pass and carry on, retry with a limit, or stop and ask a person.
-- Anything I can't undo should wait for a person.
+- My publish smoke: if it fails twice, the bot opens a revert pull request and waits for my yes.
 -->

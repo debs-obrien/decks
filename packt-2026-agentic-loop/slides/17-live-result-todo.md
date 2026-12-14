@@ -3,57 +3,32 @@ layout: default
 class: devsum-slide
 ---
 
-<div class="slide-inner center">
+<div class="slide-inner">
 
-<div class="todo-box">
-  <div class="todo-badge">Status</div>
-  <p class="todo-title">Not live yet</p>
-  <p class="todo-sub">Merged today. A new video will be the first change through it.</p>
+<h2 style="margin-bottom:18px">Where it is now</h2>
+
+<div class="card-row" style="gap:16px">
+  <div class="task-card" style="border-top:3px solid var(--accent)">
+    <span class="task-id" style="color:var(--accent)">Proven</span>
+    <h3>The bug hunt ran after I replaced the token.</h3>
+  </div>
+  <div class="task-card" style="border-top:3px solid var(--orange)">
+    <span class="task-id" style="color:var(--orange)">Not yet</span>
+    <h3>Nothing has published on its own.</h3>
+  </div>
+  <div class="task-card" style="border-top:3px solid var(--blue)">
+    <span class="task-id" style="color:var(--blue)">Next</span>
+    <h3>A new video is the first real run.</h3>
+  </div>
 </div>
 
 </div>
-
-<style>
-.todo-box {
-  max-width: 920px;
-  margin: 0 auto;
-  padding: 40px 36px;
-  border-radius: 18px;
-  border: 3px dashed rgba(180, 83, 9, 0.45);
-  background: rgba(180, 83, 9, 0.06);
-  text-align: center;
-}
-.todo-badge {
-  display: inline-block;
-  font-family: var(--mono);
-  font-size: 16px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  color: #fff;
-  background: var(--brand);
-  padding: 6px 14px;
-  border-radius: 8px;
-  margin-bottom: 18px;
-}
-.todo-title {
-  font-size: 36px;
-  font-weight: 850;
-  color: var(--dark-navy);
-  margin: 0 0 14px;
-  line-height: 1.15;
-}
-.todo-sub {
-  font-size: 22px;
-  color: var(--text-dim);
-  margin: 0;
-  line-height: 1.4;
-}
-</style>
 
 <!--
-PRESENTER NOTES, STATUS
-- Rough timing: 17:30 to 18:00.
-- Merged today. Not live yet. Nothing has published through the loop.
-- A new video will be the first change through it.
-- Prep links only (not on stage): https://github.com/debs-obrien/debbie.codes/pull/754 and https://github.com/debs-obrien/debbie.codes/pull/751
+PRESENTER NOTES, WHERE IT IS NOW
+- Rough timing: 25:40 to 26:20.
+- Proven: the bug hunt ran after I replaced the token.
+- Not yet: nothing has published on its own. Publishing on its own goes live this week. Do not claim it has run end to end.
+- Next: a new video is the first real run through the publish loop.
+- Prep links only: https://github.com/debs-obrien/debbie.codes/pull/754 and https://github.com/debs-obrien/debbie.codes/pull/751
 -->
