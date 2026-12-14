@@ -11,11 +11,11 @@ class: devsum-slide
 
 <div class="card-row" style="margin-top:22px;gap:16px">
   <div class="task-card" style="border-left:4px solid var(--blue)">
-    <span class="task-id" style="color:var(--blue)">5–6</span>
+    <span class="task-id" style="color:var(--blue)">5-6</span>
     <h3>Bot identity and alerts</h3>
   </div>
   <div class="task-card" style="border-left:4px solid var(--orange)">
-    <span class="task-id" style="color:var(--orange)">7–10</span>
+    <span class="task-id" style="color:var(--orange)">7-10</span>
     <h3>Human gate. Secrets stay on main.</h3>
   </div>
   <div class="task-card" style="border-left:4px solid var(--accent)">
