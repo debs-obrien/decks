@@ -60,7 +60,7 @@ class: devsum-slide
   margin-bottom: 6px;
 }
 .prim-map {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 700;
   color: var(--accent);
   margin-bottom: 10px;

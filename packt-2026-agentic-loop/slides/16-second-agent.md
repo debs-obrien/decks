@@ -21,7 +21,7 @@ class: devsum-slide
   <div class="task-card">
     <span class="task-id" style="color:var(--accent)">Fix shape</span>
     <h3 style="font-size:24px">Untrusted check. Trusted merge from main's code.</h3>
-    <p>Plus more issues the independent review found that I had missed.</p>
+    <p>Plus more issues the second agent found that I had missed.</p>
   </div>
 </div>
 

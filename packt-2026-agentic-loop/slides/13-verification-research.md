@@ -7,7 +7,7 @@ class: devsum-slide
 
 <h2 style="margin-bottom:22px">What people keep landing on</h2>
 
-<div class="card-row" style="gap:16px;margin-bottom:16px">
+<div class="quote-grid">
   <div class="task-card" style="padding:16px 18px">
     <span class="task-id">Lauren Tan</span>
     <h3 style="font-size:22px;margin:8px 0 0;line-height:1.3">"The most critical skill ... is a high quality verification skill."</h3>
@@ -16,18 +16,25 @@ class: devsum-slide
     <span class="task-id" style="color:var(--blue)">Addy Osmani</span>
     <h3 style="font-size:22px;margin:8px 0 0;line-height:1.3">"I would always prefer a much better feedback loop to a slightly better model."</h3>
   </div>
-</div>
-
-<div class="card-row" style="gap:16px">
   <div class="task-card" style="padding:16px 18px">
-    <span class="task-id" style="color:var(--purple)">Matt Pocock</span>
-    <h3 style="font-size:22px;margin:8px 0 0;line-height:1.3">Independent agents need feedback loops so the AI can verify its own work.</h3>
+    <span class="task-id" style="color:var(--purple-text)">Matt Pocock</span>
+    <h3 style="font-size:22px;margin:8px 0 0;line-height:1.3">"You need feedback loops so the AI can verify its own work."</h3>
   </div>
   <div class="task-card" style="padding:16px 18px">
     <span class="task-id" style="color:var(--orange)">Kent C. Dodds</span>
     <h3 style="font-size:22px;margin:8px 0 0;line-height:1.3">"Agents can write code. ... The hard part is trusting what they ship."</h3>
   </div>
 </div>
+
+<style>
+.quote-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+</style>
 
 </div>
 

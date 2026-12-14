@@ -9,9 +9,9 @@ class: devsum-slide
 <h2 style="margin-top:10px">The agent does one job</h2>
 <p class="lede">Browse. Fix. Open a PR. Publish a draft. One action per loop.</p>
 
-<div class="card-stack" style="max-width:920px;margin-top:18px">
+<div class="card-stack" style="max-width:920px;margin:18px auto 0">
   <div class="task-card" style="border-left:4px solid var(--purple)">
-    <span class="task-id" style="color:var(--purple)">Example</span>
+    <span class="task-id" style="color:var(--purple-text)">Example</span>
     <h3>Hunt agent browses the live site and files a real bug</h3>
     <p>Not "be helpful". One job, with a clear done state.</p>
   </div>

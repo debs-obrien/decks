@@ -5,12 +5,10 @@ class: devsum-slide
 
 <div class="slide-inner center">
 
-<h2 style="margin-bottom:20px">Live result: first real run</h2>
-
 <div class="todo-box">
-  <div class="todo-badge">TODO</div>
-  <p class="todo-title">Drop in the first real run result here</p>
-  <p class="todo-sub">Screenshot, timings, what passed, what waited for Debbie.</p>
+  <div class="todo-badge">Live result</div>
+  <p class="todo-title">First real run</p>
+  <p class="todo-sub">Screenshot, what passed, what waited for me.</p>
   <p class="todo-sub muted">Placeholder on purpose. Fill before stage.</p>
 </div>
 
@@ -29,7 +27,7 @@ class: devsum-slide
 .todo-badge {
   display: inline-block;
   font-family: var(--mono);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 800;
   letter-spacing: 2px;
   color: #000;
@@ -51,7 +49,7 @@ class: devsum-slide
   margin: 0 0 8px;
 }
 .todo-sub.muted {
-  color: var(--text-muted);
+  color: var(--text-dim);
   font-size: 18px;
   margin-top: 16px;
 }
@@ -60,6 +58,6 @@ class: devsum-slide
 <!--
 PRESENTER NOTES, LIVE RESULT PLACEHOLDER
 - Rough timing: 21:00 to 22:00.
-- Obvious TODO so I can drop the proof run in later.
+- Visible placeholder so I can drop the proof run in later.
 - If still empty on the day: say "this is where the first honest end-to-end run goes" and move on.
 -->

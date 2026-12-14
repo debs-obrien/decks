@@ -9,7 +9,7 @@ class: devsum-slide
 <h2 style="margin-top:10px;font-size:40px">Make it safe to leave running</h2>
 <p class="lede" style="margin-bottom:14px">Identity, alerts, humans, and a second pair of eyes.</p>
 
-<div class="card-stack" style="max-width:1000px;gap:10px">
+<div class="card-stack" style="max-width:1000px;gap:10px;margin:0 auto">
   <div class="task-card" style="padding:14px 18px;display:flex;gap:16px;align-items:center">
     <span class="step-num">5</span>
     <div><h3 style="margin:0;font-size:24px">Identity with least privilege and short-lived tokens</h3></div>

@@ -15,6 +15,11 @@ class: devsum-slide
   <div class="loop-node n4"><span class="num">4</span><span class="lab">Decide</span></div>
   <div class="loop-node n5"><span class="num">5</span><span class="lab">Repeat</span></div>
   <div class="loop-center">Loop</div>
+  <div class="loop-arrow a12">→</div>
+  <div class="loop-arrow a23">→</div>
+  <div class="loop-arrow a34">→</div>
+  <div class="loop-arrow a45">→</div>
+  <div class="loop-arrow a51">→</div>
 </div>
 
 </div>
@@ -42,6 +47,7 @@ class: devsum-slide
   font-size: 28px;
   font-weight: 850;
   color: var(--accent);
+  z-index: 2;
 }
 .loop-node {
   position: absolute;
@@ -55,9 +61,10 @@ class: devsum-slide
   align-items: center;
   justify-content: center;
   gap: 4px;
+  z-index: 2;
 }
 .loop-node .num {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 800;
   letter-spacing: 1px;
   color: var(--accent);
@@ -74,10 +81,24 @@ class: devsum-slide
 .loop-node.n4 { left: 60px; bottom: 48px; border-color: var(--orange); }
 .loop-node.n5 { left: 8px; top: 160px; border-color: var(--pink); }
 .loop-node.n1 .num { color: var(--blue); }
-.loop-node.n2 .num { color: var(--purple); }
+.loop-node.n2 .num { color: var(--purple-text); }
 .loop-node.n3 .num { color: var(--accent); }
 .loop-node.n4 .num { color: var(--orange); }
 .loop-node.n5 .num { color: var(--pink); }
+.loop-arrow {
+  position: absolute;
+  color: var(--accent2);
+  font-size: 36px;
+  font-weight: 900;
+  z-index: 3;
+  line-height: 1;
+  text-shadow: 0 0 8px rgba(0,0,0,.8);
+}
+.loop-arrow.a12 { right: 70px; top: 82px; transform: rotate(55deg); }
+.loop-arrow.a23 { right: 40px; bottom: 145px; transform: rotate(125deg); }
+.loop-arrow.a34 { left: 236px; bottom: 22px; transform: rotate(180deg); }
+.loop-arrow.a45 { left: 40px; bottom: 145px; transform: rotate(235deg); }
+.loop-arrow.a51 { left: 70px; top: 82px; transform: rotate(305deg); }
 </style>
 
 <!--

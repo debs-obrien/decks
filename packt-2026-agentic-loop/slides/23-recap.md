@@ -6,18 +6,23 @@ class: devsum-slide
 <div class="slide-inner center">
 
 <h2 style="margin-bottom:8px">Recap</h2>
-<p class="lede" style="margin-bottom:16px">Build the loop. Then make green mean something.</p>
+<p class="lede" style="margin-bottom:12px">Build the loop. Then make green mean something.</p>
 
-<div class="loop-ring small" aria-hidden="true">
+<div class="loop-ring" aria-hidden="true">
   <div class="loop-node n1"><span class="num">1</span><span class="lab">Trigger</span></div>
   <div class="loop-node n2"><span class="num">2</span><span class="lab">Act</span></div>
   <div class="loop-node n3"><span class="num">3</span><span class="lab">Verify</span></div>
   <div class="loop-node n4"><span class="num">4</span><span class="lab">Decide</span></div>
   <div class="loop-node n5"><span class="num">5</span><span class="lab">Repeat</span></div>
   <div class="loop-center">Loop</div>
+  <div class="loop-arrow a12">→</div>
+  <div class="loop-arrow a23">→</div>
+  <div class="loop-arrow a34">→</div>
+  <div class="loop-arrow a45">→</div>
+  <div class="loop-arrow a51">→</div>
 </div>
 
-<p style="font-size:28px;font-weight:800;margin-top:8px;max-width:900px;margin-left:auto;margin-right:auto">
+<p style="font-size:28px;font-weight:800;margin-top:10px;max-width:900px;margin-left:auto;margin-right:auto">
   Green means it finished. <span class="orange">Not that it happened.</span>
 </p>
 
@@ -26,32 +31,32 @@ class: devsum-slide
 <style>
 .loop-ring {
   position: relative;
-  width: 420px;
-  height: 420px;
+  width: 480px;
+  height: 480px;
   margin: 0 auto;
 }
-.loop-ring.small { width: 400px; height: 400px; }
 .loop-center {
   position: absolute;
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
-  width: 100px;
-  height: 100px;
+  width: 110px;
+  height: 110px;
   border-radius: 50%;
   background: rgba(46,173,51,.12);
   border: 2px solid rgba(46,173,51,.45);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 24px;
+  font-size: 26px;
   font-weight: 850;
   color: var(--accent);
+  z-index: 2;
 }
 .loop-node {
   position: absolute;
-  width: 130px;
-  height: 76px;
+  width: 140px;
+  height: 82px;
   background: var(--surface);
   border: 2px solid var(--code-border);
   border-radius: 14px;
@@ -60,29 +65,44 @@ class: devsum-slide
   align-items: center;
   justify-content: center;
   gap: 2px;
+  z-index: 2;
 }
 .loop-node .num {
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 800;
   letter-spacing: 1px;
   color: var(--accent);
   text-transform: uppercase;
 }
 .loop-node .lab {
-  font-size: 22px;
+  font-size: 24px;
   font-weight: 850;
   line-height: 1;
 }
-.loop-node.n1 { left: 135px; top: 10px; border-color: var(--blue); }
-.loop-node.n2 { right: 4px; top: 120px; border-color: var(--purple); }
-.loop-node.n3 { right: 40px; bottom: 36px; border-color: var(--accent); }
-.loop-node.n4 { left: 40px; bottom: 36px; border-color: var(--orange); }
-.loop-node.n5 { left: 4px; top: 120px; border-color: var(--pink); }
+.loop-node.n1 { left: 170px; top: 12px; border-color: var(--blue); }
+.loop-node.n2 { right: 6px; top: 140px; border-color: var(--purple); }
+.loop-node.n3 { right: 48px; bottom: 42px; border-color: var(--accent); }
+.loop-node.n4 { left: 48px; bottom: 42px; border-color: var(--orange); }
+.loop-node.n5 { left: 6px; top: 140px; border-color: var(--pink); }
 .loop-node.n1 .num { color: var(--blue); }
-.loop-node.n2 .num { color: var(--purple); }
+.loop-node.n2 .num { color: var(--purple-text); }
 .loop-node.n3 .num { color: var(--accent); }
 .loop-node.n4 .num { color: var(--orange); }
 .loop-node.n5 .num { color: var(--pink); }
+.loop-arrow {
+  position: absolute;
+  color: var(--accent2);
+  font-size: 34px;
+  font-weight: 900;
+  z-index: 3;
+  line-height: 1;
+  text-shadow: 0 0 8px rgba(0,0,0,.8);
+}
+.loop-arrow.a12 { right: 62px; top: 72px; transform: rotate(55deg); }
+.loop-arrow.a23 { right: 34px; bottom: 132px; transform: rotate(125deg); }
+.loop-arrow.a34 { left: 214px; bottom: 18px; transform: rotate(180deg); }
+.loop-arrow.a45 { left: 34px; bottom: 132px; transform: rotate(235deg); }
+.loop-arrow.a51 { left: 62px; top: 72px; transform: rotate(305deg); }
 </style>
 
 <!--

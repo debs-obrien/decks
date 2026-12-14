@@ -377,6 +377,12 @@ iframe {
   margin-bottom: 26px;
   max-width: 1040px;
 }
+.slidev-layout.devsum-slide .slide-inner.center > h2 + p,
+.slidev-layout.devsum-slide .slide-inner.center > .lede {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
 
 /* Body paragraph default inside a slide. */
 .slidev-layout.devsum-slide .slide-inner p {
@@ -408,7 +414,7 @@ iframe {
   margin: 8px 0 0;
 }
 .slidev-layout.devsum-slide .task-card .task-id {
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 800;
   letter-spacing: 1.3px;
   text-transform: uppercase;
@@ -420,6 +426,8 @@ iframe {
   flex-direction: column;
   gap: 10px;
   max-width: 980px;
+  margin-left: auto;
+  margin-right: auto;
 }
 .slidev-layout.devsum-slide .card-row {
   display: flex;
@@ -575,6 +583,7 @@ iframe {
   --accent: #2ead33;
   --accent2: #22cc88;
   --purple: #7c3aed;
+  --purple-text: #a78bfa;
   --blue: #3b82f6;
   --orange: #f59e0b;
   --red: #ef4444;
@@ -635,7 +644,7 @@ p,
   color: var(--accent2);
 }
 .purple {
-  color: var(--purple);
+  color: var(--purple-text);
 }
 .blue {
   color: var(--blue);
@@ -721,7 +730,7 @@ p,
   color: #4ade80;
 }
 .code-block .cm {
-  color: #6b7280;
+  color: #9ca3af;
   font-style: italic;
 }
 .code-block .num {
@@ -1023,7 +1032,7 @@ tr.row-success:hover td {
   color: var(--accent2);
 }
 .convo .who.ai {
-  color: var(--purple);
+  color: var(--purple-text);
 }
 .convo .bubble {
   padding: 10px 16px;
@@ -1097,7 +1106,7 @@ tr.row-success:hover td {
   font-family: var(--mono);
   color: var(--accent);
   font-weight: 600;
-  font-size: 13px;
+  font-size: 16px;
   letter-spacing: 0.5px;
 }
 .task-card h3 {
@@ -1126,7 +1135,7 @@ tr.row-success:hover td {
   border-radius: 24px;
   background: rgba(46, 173, 51, 0.1);
   border: 1px solid rgba(46, 173, 51, 0.2);
-  font-size: 15px;
+  font-size: 16px;
   color: var(--accent);
   font-weight: 500;
   letter-spacing: 0.5px;

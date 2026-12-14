@@ -11,7 +11,7 @@ class: devsum-slide
 <div class="about-text">
 <span class="title-badge">Hi, I'm</span>
 <h1>Debbie O&rsquo;Brien</h1>
-<p class="about-role">Independent Developer Educator · debbie.codes</p>
+<p class="about-role">Developer Educator · debbie.codes</p>
 <ul class="feature-list about-list">
 <li><span class="icon">🧪</span><span>I teach <span class="bold">testing, agents, and real workflows</span></span></li>
 <li><span class="icon">🔁</span><span>I build loops on my own site so I can show the honest version</span></li>

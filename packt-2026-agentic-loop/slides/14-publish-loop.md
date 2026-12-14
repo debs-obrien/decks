@@ -18,20 +18,26 @@ class: devsum-slide
   <div class="pub-step" style="border-color:var(--orange)"><span>4</span><b>Live check</b><small>Prove it on production</small></div>
 </div>
 
-<div class="task-card" style="margin-top:18px;border-left:4px solid var(--red);max-width:1040px">
+<div class="task-card pub-fail" style="margin-top:18px;border-left:4px solid var(--red)">
   <span class="task-id" style="color:var(--red)">On fail ×2</span>
-  <h3 style="font-size:24px">Open a revert PR and wait for Debbie</h3>
+  <h3 style="font-size:24px">Open a revert PR and wait for me</h3>
   <p style="font-size:20px">The loop stops. It does not keep guessing.</p>
 </div>
 
 </div>
 
 <style>
+.pub-flow,
+.pub-fail {
+  max-width: 1040px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
 .pub-flow {
   display: flex;
   align-items: stretch;
   gap: 8px;
-  max-width: 1100px;
 }
 .pub-step {
   flex: 1;
@@ -48,7 +54,7 @@ class: devsum-slide
   justify-content: center;
 }
 .pub-step span {
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 800;
   letter-spacing: 1px;
   color: var(--accent);

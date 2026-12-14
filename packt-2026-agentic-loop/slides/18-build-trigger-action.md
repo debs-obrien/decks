@@ -16,7 +16,7 @@ class: devsum-slide
     <p>Schedule, label, or PR event. One. Write it down.</p>
   </div>
   <div class="task-card" style="border-left:4px solid var(--purple)">
-    <span class="task-id" style="color:var(--purple)">2. Action</span>
+    <span class="task-id" style="color:var(--purple-text)">2. Action</span>
     <h3>Define the one job</h3>
     <p>What does "done" look like in one sentence?</p>
   </div>

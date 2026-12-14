@@ -7,7 +7,7 @@ class: devsum-slide
 
 <span class="title-badge">Step 4 · Decide</span>
 <h2 style="margin-top:10px">Pass, retry, or stop</h2>
-<p class="lede">The loop needs a clear next move. Not vibes.</p>
+<p class="lede">The loop needs a clear next move. Not a guess.</p>
 
 <div class="diagram-chain" style="margin-top:30px">
   <div class="diagram-node green">
@@ -15,13 +15,13 @@ class: devsum-slide
     <div class="label">Pass</div>
     <div class="sub">Ship or move on</div>
   </div>
-  <div class="diagram-arrow">/</div>
+  <div class="diagram-arrow" style="font-size:22px">or</div>
   <div class="diagram-node orange">
     <div class="icon">🔁</div>
     <div class="label">Retry</div>
     <div class="sub">Cap it (e.g. 2)</div>
   </div>
-  <div class="diagram-arrow">/</div>
+  <div class="diagram-arrow" style="font-size:22px">or</div>
   <div class="diagram-node red">
     <div class="icon">🙋</div>
     <div class="label">Stop</div>

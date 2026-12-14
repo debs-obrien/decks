@@ -29,6 +29,8 @@ class: devsum-slide
   grid-template-columns: 1fr 1fr;
   gap: 10px 24px;
   max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
 }
 .check-item {
   background: var(--surface);
